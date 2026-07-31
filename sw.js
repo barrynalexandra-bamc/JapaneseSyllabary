@@ -1,6 +1,6 @@
 // Service Worker：離線快取整個 App（頁面、樣式、程式、假名資料、筆順 SVG）
 // 更新版本號（CACHE_VERSION）即可讓使用者下次開啟時抓到新版本並清掉舊快取。
-const CACHE_VERSION = "kana-app-v2";
+const CACHE_VERSION = "kana-app-v3";
 
 const APP_SHELL = [
   "./",
@@ -32,12 +32,14 @@ self.addEventListener("install", (event) => {
     (async () => {
       const cache = await caches.open(CACHE_VERSION);
       await cache.addAll(APP_SHELL);
-      try {
-        const manifestRes = await fetch("assets/strokes/manifest.json");
-        const strokeFiles = await manifestRes.json();
-        await cache.addAll(strokeFiles);
-      } catch (e) {
-        console.warn("筆順資料預先快取失敗，將於使用時逐一快取", e);
+      for (const manifestUrl of ["assets/strokes/manifest.json", "assets/audio/manifest.json"]) {
+        try {
+          const manifestRes = await fetch(manifestUrl);
+          const files = await manifestRes.json();
+          await cache.addAll(files);
+        } catch (e) {
+          console.warn(`${manifestUrl} 預先快取失敗，將於使用時逐一快取`, e);
+        }
       }
       self.skipWaiting();
     })()
