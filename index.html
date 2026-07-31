@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>五十音學習</title>
+  <meta name="description" content="給完全零基礎初學者的日文五十音（平假名／片假名）學習 App" />
+  <meta name="theme-color" content="#2b3a55" />
+
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- iOS Safari「加入主畫面」相關設定 -->
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="五十音" />
+
+  <link rel="icon" href="assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <button id="header-back" class="back-btn" style="visibility:hidden">←</button>
+      <h1 id="header-title">五十音學習</h1>
+      <span style="width:24px"></span>
+    </header>
+
+    <main class="view" id="view-root"></main>
+
+    <nav class="tabbar" id="tabbar">
+      <button data-tab="home" class="active"><span class="icon">🏠</span>總表</button>
+      <button data-tab="quiz"><span class="icon">📝</span>測驗</button>
+      <button data-tab="progress"><span class="icon">📊</span>進度</button>
+    </nav>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
