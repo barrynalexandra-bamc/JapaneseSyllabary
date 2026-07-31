@@ -40,17 +40,26 @@ function speakWithTTS(text) {
       console.warn("此瀏覽器不支援語音合成");
       return resolve(false);
     }
-    // iOS Safari：先取消佇列中殘留的發音，避免卡住
-    speechSynthesis.cancel();
-    const utter = new SpeechSynthesisUtterance(text);
-    utter.lang = "ja-JP";
-    utter.rate = 0.85;
-    utter.pitch = 1;
+    // iOS Safari 若在還有殘留發音時直接 cancel()+speak()，開頭常會被裁掉，
+    // 所以只在真的還有東西在講/排隊時才 cancel。
+    if (speechSynthesis.speaking || speechSynthesis.pending) {
+      speechSynthesis.cancel();
+    }
+    speechSynthesis.resume(); // iOS 有時會卡在 paused 狀態
+
     pickJapaneseVoice().then((voice) => {
-      if (voice) utter.voice = voice;
-      utter.onend = () => resolve(true);
-      utter.onerror = () => resolve(false);
-      speechSynthesis.speak(utter);
+      // iOS Safari 有個已知 bug：cancel() 之後立刻 speak()，新語音的開頭會被吃掉、
+      // 聽起來又短又怪。加一個很短的延遲讓語音引擎重置完成，可以大幅改善。
+      setTimeout(() => {
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = "ja-JP";
+        utter.rate = 0.72; // 假名多半只有 1 個音節，語速放慢一點聽起來才不會又急又短
+        utter.pitch = 1;
+        if (voice) utter.voice = voice;
+        utter.onend = () => resolve(true);
+        utter.onerror = () => resolve(false);
+        speechSynthesis.speak(utter);
+      }, 120);
     });
   });
 }
