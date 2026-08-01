@@ -1,6 +1,6 @@
 // Service Worker：離線快取整個 App（頁面、樣式、程式、假名資料、筆順 SVG）
 // 更新版本號（CACHE_VERSION）即可讓使用者下次開啟時抓到新版本並清掉舊快取。
-const CACHE_VERSION = "kana-app-v3";
+const CACHE_VERSION = "kana-app-v4";
 
 const APP_SHELL = [
   "./",

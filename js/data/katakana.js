@@ -2,417 +2,1111 @@ export const KATAKANA = [
   // ===== seion (46) =====
   { character: "ア", romaji: "a", type: "katakana", category: "seion", audioUrl: "assets/audio/1b4c4cc65ff2.mp3", exampleWords: [
     { word: "アメリカ", romaji: "amerika", meaning: "美國", audioUrl: "assets/audio/2dcbf2a36cf1.mp3" },
-    { word: "アイス", romaji: "aisu", meaning: "冰淇淋", audioUrl: "assets/audio/e48a17956db5.mp3" }
+    { word: "アイス", romaji: "aisu", meaning: "冰淇淋", audioUrl: "assets/audio/e48a17956db5.mp3" },
+    { word: "アニメ", romaji: "anime", meaning: "動畫", audioUrl: "assets/audio/70092af8e575.mp3" },
+    { word: "アルバム", romaji: "arubamu", meaning: "相簿", audioUrl: "assets/audio/d720ac115b29.mp3" },
+    { word: "アパート", romaji: "apaato", meaning: "公寓", audioUrl: "assets/audio/410cbef3e768.mp3" },
+    { word: "アイロン", romaji: "airon", meaning: "熨斗", audioUrl: "assets/audio/eeadc2e1b4b8.mp3" },
+    { word: "アイデア", romaji: "aidea", meaning: "點子", audioUrl: "assets/audio/73575c649a80.mp3" },
+    { word: "アルバイト", romaji: "arubaito", meaning: "打工", audioUrl: "assets/audio/1896d42b18de.mp3" },
+    { word: "アクセサリー", romaji: "akusesarii", meaning: "飾品", audioUrl: "assets/audio/56301c76c130.mp3" },
+    { word: "アナウンサー", romaji: "anaunsaa", meaning: "播報員", audioUrl: "assets/audio/efe3390fc621.mp3" }
   ]},
   { character: "イ", romaji: "i", type: "katakana", category: "seion", audioUrl: "assets/audio/b284de61340b.mp3", exampleWords: [
     { word: "イタリア", romaji: "itaria", meaning: "義大利", audioUrl: "assets/audio/f043c656b4ea.mp3" },
-    { word: "インク", romaji: "inku", meaning: "墨水", audioUrl: "assets/audio/c69ce7c2e8b6.mp3" }
+    { word: "インク", romaji: "inku", meaning: "墨水", audioUrl: "assets/audio/c69ce7c2e8b6.mp3" },
+    { word: "イヤホン", romaji: "iyahon", meaning: "耳機", audioUrl: "assets/audio/62c00870622a.mp3" },
+    { word: "イメージ", romaji: "imeeji", meaning: "印象", audioUrl: "assets/audio/0ece1be953d7.mp3" },
+    { word: "インド", romaji: "indo", meaning: "印度", audioUrl: "assets/audio/b7e02fc879dc.mp3" },
+    { word: "イベント", romaji: "ibento", meaning: "活動", audioUrl: "assets/audio/e18b1ea15d9c.mp3" },
+    { word: "インターネット", romaji: "intaanetto", meaning: "網路", audioUrl: "assets/audio/d987d4b7cab4.mp3" },
+    { word: "イギリス", romaji: "igirisu", meaning: "英國", audioUrl: "assets/audio/67c73f17c865.mp3" },
+    { word: "イラスト", romaji: "irasuto", meaning: "插畫", audioUrl: "assets/audio/1232a9d8485f.mp3" },
+    { word: "インタビュー", romaji: "intabyuu", meaning: "訪問", audioUrl: "assets/audio/073eafeb0c95.mp3" }
   ]},
   { character: "ウ", romaji: "u", type: "katakana", category: "seion", audioUrl: "assets/audio/86686c311378.mp3", exampleWords: [
     { word: "ウール", romaji: "uuru", meaning: "羊毛", audioUrl: "assets/audio/33d1a32d6b50.mp3" },
-    { word: "ウイスキー", romaji: "uisukii", meaning: "威士忌", audioUrl: "assets/audio/4a4fb9af94a6.mp3" }
+    { word: "ウイスキー", romaji: "uisukii", meaning: "威士忌", audioUrl: "assets/audio/4a4fb9af94a6.mp3" },
+    { word: "ウサギ", romaji: "usagi", meaning: "兔子", audioUrl: "assets/audio/14416cb88211.mp3" },
+    { word: "ウエスト", romaji: "uesuto", meaning: "腰圍", audioUrl: "assets/audio/a25b68f20ba0.mp3" },
+    { word: "ウエイター", romaji: "ueitaa", meaning: "服務生", audioUrl: "assets/audio/744093a22dea.mp3" },
+    { word: "ウニ", romaji: "uni", meaning: "海膽", audioUrl: "assets/audio/69ada0108ba8.mp3" },
+    { word: "ウインドウ", romaji: "uindou", meaning: "視窗", audioUrl: "assets/audio/f1954f212061.mp3" },
+    { word: "ウイルス", romaji: "uirusu", meaning: "病毒", audioUrl: "assets/audio/fcd7a1405fb1.mp3" },
+    { word: "ウエハース", romaji: "uehaasu", meaning: "威化餅乾", audioUrl: "assets/audio/c2a002033d7d.mp3" },
+    { word: "ウインナー", romaji: "uinnaa", meaning: "維也納香腸", audioUrl: "assets/audio/8f5ee165c19e.mp3" }
   ]},
   { character: "エ", romaji: "e", type: "katakana", category: "seion", audioUrl: "assets/audio/3707bab0c47b.mp3", exampleWords: [
     { word: "エアコン", romaji: "eakon", meaning: "冷氣", audioUrl: "assets/audio/53f2d6a079d3.mp3" },
-    { word: "エレベーター", romaji: "erebeetaa", meaning: "電梯", audioUrl: "assets/audio/6bc049363dc1.mp3" }
+    { word: "エレベーター", romaji: "erebeetaa", meaning: "電梯", audioUrl: "assets/audio/6bc049363dc1.mp3" },
+    { word: "エプロン", romaji: "epuron", meaning: "圍裙", audioUrl: "assets/audio/16288155e65c.mp3" },
+    { word: "エネルギー", romaji: "enerugii", meaning: "能量", audioUrl: "assets/audio/578325b56bfa.mp3" },
+    { word: "エスカレーター", romaji: "esukareetaa", meaning: "手扶梯", audioUrl: "assets/audio/3aec93cc92f6.mp3" },
+    { word: "エンジン", romaji: "enjin", meaning: "引擎", audioUrl: "assets/audio/b31743889359.mp3" },
+    { word: "エコ", romaji: "eko", meaning: "環保", audioUrl: "assets/audio/182b1a0ec0a2.mp3" },
+    { word: "エラー", romaji: "eraa", meaning: "錯誤", audioUrl: "assets/audio/ec6399d678a4.mp3" },
+    { word: "エステ", romaji: "esute", meaning: "美容", audioUrl: "assets/audio/ee5c9d2cf8b2.mp3" },
+    { word: "エキストラ", romaji: "ekisutora", meaning: "臨時演員", audioUrl: "assets/audio/e378cb8e26f4.mp3" }
   ]},
   { character: "オ", romaji: "o", type: "katakana", category: "seion", audioUrl: "assets/audio/06716d34cc81.mp3", exampleWords: [
     { word: "オレンジ", romaji: "orenji", meaning: "柳橙", audioUrl: "assets/audio/831166ef4b1b.mp3" },
-    { word: "オムレツ", romaji: "omuretsu", meaning: "蛋捲", audioUrl: "assets/audio/1a7cf79a4513.mp3" }
+    { word: "オムレツ", romaji: "omuretsu", meaning: "蛋捲", audioUrl: "assets/audio/1a7cf79a4513.mp3" },
+    { word: "オーストラリア", romaji: "oosutoraria", meaning: "澳洲", audioUrl: "assets/audio/94040c19e00e.mp3" },
+    { word: "オートバイ", romaji: "ootobai", meaning: "摩托車", audioUrl: "assets/audio/5467a3b877e0.mp3" },
+    { word: "オルガン", romaji: "orugan", meaning: "風琴", audioUrl: "assets/audio/bd1cc5db35bf.mp3" },
+    { word: "オアシス", romaji: "oashisu", meaning: "綠洲", audioUrl: "assets/audio/2083a354bb19.mp3" },
+    { word: "オペラ", romaji: "opera", meaning: "歌劇", audioUrl: "assets/audio/396503b74e64.mp3" },
+    { word: "オフィス", romaji: "ofisu", meaning: "辦公室", audioUrl: "assets/audio/f713282a59b5.mp3" },
+    { word: "オリンピック", romaji: "orinpikku", meaning: "奧運", audioUrl: "assets/audio/8674d24e69d0.mp3" },
+    { word: "オムライス", romaji: "omuraisu", meaning: "蛋包飯", audioUrl: "assets/audio/98e69103a2a7.mp3" }
   ]},
   { character: "カ", romaji: "ka", type: "katakana", category: "seion", audioUrl: "assets/audio/00ed9f08e29e.mp3", exampleWords: [
     { word: "カメラ", romaji: "kamera", meaning: "相機", audioUrl: "assets/audio/fb6e4872b720.mp3" },
-    { word: "カレー", romaji: "karee", meaning: "咖哩", audioUrl: "assets/audio/c14314827041.mp3" }
+    { word: "カレー", romaji: "karee", meaning: "咖哩", audioUrl: "assets/audio/c14314827041.mp3" },
+    { word: "カード", romaji: "kaado", meaning: "卡片", audioUrl: "assets/audio/ab1110fbbc07.mp3" },
+    { word: "カバン", romaji: "kaban", meaning: "包包", audioUrl: "assets/audio/b817e7b58822.mp3" },
+    { word: "カレンダー", romaji: "karendaa", meaning: "月曆", audioUrl: "assets/audio/340ba3962c52.mp3" },
+    { word: "カウンター", romaji: "kauntaa", meaning: "櫃檯", audioUrl: "assets/audio/0fba371420b3.mp3" },
+    { word: "カプセル", romaji: "kapuseru", meaning: "膠囊", audioUrl: "assets/audio/b0d9f2fa7384.mp3" },
+    { word: "カーテン", romaji: "kaaten", meaning: "窗簾", audioUrl: "assets/audio/e0db2b108c65.mp3" },
+    { word: "カタログ", romaji: "katarogu", meaning: "型錄", audioUrl: "assets/audio/eabd37725597.mp3" },
+    { word: "カナダ", romaji: "kanada", meaning: "加拿大", audioUrl: "assets/audio/73266ed7c3d5.mp3" }
   ]},
   { character: "キ", romaji: "ki", type: "katakana", category: "seion", audioUrl: "assets/audio/408ae436f0e0.mp3", exampleWords: [
     { word: "キロ", romaji: "kiro", meaning: "公斤", audioUrl: "assets/audio/b3af9a7dd56d.mp3" },
-    { word: "キス", romaji: "kisu", meaning: "親吻", audioUrl: "assets/audio/38e8334f0533.mp3" }
+    { word: "キス", romaji: "kisu", meaning: "親吻", audioUrl: "assets/audio/38e8334f0533.mp3" },
+    { word: "キーボード", romaji: "kiiboodo", meaning: "鍵盤", audioUrl: "assets/audio/7ddbd7cde32a.mp3" },
+    { word: "キッチン", romaji: "kicchin", meaning: "廚房", audioUrl: "assets/audio/e45020993075.mp3" },
+    { word: "キノコ", romaji: "kinoko", meaning: "蘑菇", audioUrl: "assets/audio/bf3d4468e630.mp3" },
+    { word: "キツネ", romaji: "kitsune", meaning: "狐狸", audioUrl: "assets/audio/6fb774f6c341.mp3" },
+    { word: "キリン", romaji: "kirin", meaning: "長頸鹿", audioUrl: "assets/audio/d89deddf240a.mp3" },
+    { word: "キウイ", romaji: "kiui", meaning: "奇異果", audioUrl: "assets/audio/7b0ac1cd081c.mp3" },
+    { word: "キムチ", romaji: "kimuchi", meaning: "泡菜", audioUrl: "assets/audio/51a6eaa8aa8b.mp3" },
+    { word: "キップ", romaji: "kippu", meaning: "車票", audioUrl: "assets/audio/224559e26c80.mp3" }
   ]},
   { character: "ク", romaji: "ku", type: "katakana", category: "seion", audioUrl: "assets/audio/15901a60a347.mp3", exampleWords: [
     { word: "クラス", romaji: "kurasu", meaning: "班級", audioUrl: "assets/audio/8b27332ee07f.mp3" },
-    { word: "クッキー", romaji: "kukkii", meaning: "餅乾", audioUrl: "assets/audio/93bf2865d530.mp3" }
+    { word: "クッキー", romaji: "kukkii", meaning: "餅乾", audioUrl: "assets/audio/93bf2865d530.mp3" },
+    { word: "クリーム", romaji: "kuriimu", meaning: "奶油", audioUrl: "assets/audio/659f771ba63f.mp3" },
+    { word: "クッション", romaji: "kusshon", meaning: "靠墊", audioUrl: "assets/audio/37f608001a5a.mp3" },
+    { word: "クラシック", romaji: "kurashikku", meaning: "古典音樂", audioUrl: "assets/audio/ea12219d0ec1.mp3" },
+    { word: "クリスマス", romaji: "kurisumasu", meaning: "聖誕節", audioUrl: "assets/audio/a646289ad73a.mp3" },
+    { word: "クラブ", romaji: "kurabu", meaning: "俱樂部", audioUrl: "assets/audio/643d3c85a93e.mp3" },
+    { word: "クレヨン", romaji: "kureyon", meaning: "蠟筆", audioUrl: "assets/audio/41efa314c939.mp3" },
+    { word: "クマ", romaji: "kuma", meaning: "熊", audioUrl: "assets/audio/3e1ce95e92e4.mp3" },
+    { word: "クイズ", romaji: "kuizu", meaning: "猜謎", audioUrl: "assets/audio/93a7dd5590c1.mp3" }
   ]},
   { character: "ケ", romaji: "ke", type: "katakana", category: "seion", audioUrl: "assets/audio/b50e4b46f608.mp3", exampleWords: [
     { word: "ケーキ", romaji: "keeki", meaning: "蛋糕", audioUrl: "assets/audio/c973e21d6d52.mp3" },
-    { word: "ケチャップ", romaji: "kechappu", meaning: "番茄醬", audioUrl: "assets/audio/aecde50b0f20.mp3" }
+    { word: "ケチャップ", romaji: "kechappu", meaning: "番茄醬", audioUrl: "assets/audio/aecde50b0f20.mp3" },
+    { word: "ケース", romaji: "keesu", meaning: "盒子", audioUrl: "assets/audio/8662c94b2692.mp3" },
+    { word: "ケーブル", romaji: "keeburu", meaning: "電纜", audioUrl: "assets/audio/084c4dd45f34.mp3" },
+    { word: "ケア", romaji: "kea", meaning: "照護", audioUrl: "assets/audio/5443b97c8bff.mp3" },
+    { word: "ケチ", romaji: "kechi", meaning: "小氣鬼", audioUrl: "assets/audio/575104e7cd6d.mp3" },
+    { word: "スケート", romaji: "sukeeto", meaning: "溜冰", audioUrl: "assets/audio/8940d70063d7.mp3" },
+    { word: "バケツ", romaji: "baketsu", meaning: "水桶", audioUrl: "assets/audio/adc6fb75f3bd.mp3" },
+    { word: "ロケット", romaji: "roketto", meaning: "火箭", audioUrl: "assets/audio/0580a8a9da12.mp3" },
+    { word: "ポケット", romaji: "poketto", meaning: "口袋", audioUrl: "assets/audio/eeac642c9f10.mp3" }
   ]},
   { character: "コ", romaji: "ko", type: "katakana", category: "seion", audioUrl: "assets/audio/202a6b25e725.mp3", exampleWords: [
     { word: "コーヒー", romaji: "koohii", meaning: "咖啡", audioUrl: "assets/audio/cab9ec7ba27d.mp3" },
-    { word: "コップ", romaji: "koppu", meaning: "杯子", audioUrl: "assets/audio/d6a3164cd40d.mp3" }
+    { word: "コップ", romaji: "koppu", meaning: "杯子", audioUrl: "assets/audio/d6a3164cd40d.mp3" },
+    { word: "コアラ", romaji: "koara", meaning: "無尾熊", audioUrl: "assets/audio/c44109bd7ff5.mp3" },
+    { word: "コート", romaji: "kooto", meaning: "大衣", audioUrl: "assets/audio/9cfa0ecabe92.mp3" },
+    { word: "コピー", romaji: "kopii", meaning: "影印", audioUrl: "assets/audio/e94c21076629.mp3" },
+    { word: "コック", romaji: "kokku", meaning: "廚師", audioUrl: "assets/audio/5f43caa8e7b4.mp3" },
+    { word: "コイン", romaji: "koin", meaning: "硬幣", audioUrl: "assets/audio/19a6922d349b.mp3" },
+    { word: "コンサート", romaji: "konsaato", meaning: "演唱會", audioUrl: "assets/audio/755dc62b24a5.mp3" },
+    { word: "コンビニ", romaji: "konbini", meaning: "便利商店", audioUrl: "assets/audio/6dc0f603699b.mp3" },
+    { word: "コスモス", romaji: "kosumosu", meaning: "波斯菊", audioUrl: "assets/audio/709eb1a0246d.mp3" }
   ]},
   { character: "サ", romaji: "sa", type: "katakana", category: "seion", audioUrl: "assets/audio/bf2cbaccbc43.mp3", exampleWords: [
     { word: "サラダ", romaji: "sarada", meaning: "沙拉", audioUrl: "assets/audio/88b9442e2d9d.mp3" },
-    { word: "サッカー", romaji: "sakkaa", meaning: "足球", audioUrl: "assets/audio/5c7866a75081.mp3" }
+    { word: "サッカー", romaji: "sakkaa", meaning: "足球", audioUrl: "assets/audio/5c7866a75081.mp3" },
+    { word: "サンドイッチ", romaji: "sandoicchi", meaning: "三明治", audioUrl: "assets/audio/735e070a1dc7.mp3" },
+    { word: "サイン", romaji: "sain", meaning: "簽名", audioUrl: "assets/audio/818e2731ee93.mp3" },
+    { word: "サービス", romaji: "saabisu", meaning: "服務", audioUrl: "assets/audio/2dd5ca6b6bfa.mp3" },
+    { word: "サイクリング", romaji: "saikuringu", meaning: "騎自行車", audioUrl: "assets/audio/1090356558a4.mp3" },
+    { word: "サボテン", romaji: "saboten", meaning: "仙人掌", audioUrl: "assets/audio/179ac0b17efd.mp3" },
+    { word: "サラリーマン", romaji: "sarariiman", meaning: "上班族", audioUrl: "assets/audio/7de046e7da3e.mp3" },
+    { word: "サーフィン", romaji: "saafin", meaning: "衝浪", audioUrl: "assets/audio/24fed11d05c3.mp3" },
+    { word: "サイレン", romaji: "sairen", meaning: "警報器", audioUrl: "assets/audio/229a9284d0a9.mp3" }
   ]},
   { character: "シ", romaji: "shi", type: "katakana", category: "seion", audioUrl: "assets/audio/1afad7703773.mp3", exampleWords: [
     { word: "シーソー", romaji: "shiisoo", meaning: "蹺蹺板", audioUrl: "assets/audio/ba7b60696334.mp3" },
-    { word: "タクシー", romaji: "takushii", meaning: "計程車", audioUrl: "assets/audio/efd84ccbf402.mp3" }
+    { word: "タクシー", romaji: "takushii", meaning: "計程車", audioUrl: "assets/audio/efd84ccbf402.mp3" },
+    { word: "シール", romaji: "shiiru", meaning: "貼紙", audioUrl: "assets/audio/259977744513.mp3" },
+    { word: "シート", romaji: "shiito", meaning: "座位", audioUrl: "assets/audio/cde1dd46b041.mp3" },
+    { word: "シチュー", romaji: "shichuu", meaning: "燉菜", audioUrl: "assets/audio/fd3ab32599ed.mp3" },
+    { word: "シニア", romaji: "shinia", meaning: "資深", audioUrl: "assets/audio/e784fe6a4f62.mp3" },
+    { word: "シロップ", romaji: "shiroppu", meaning: "糖漿", audioUrl: "assets/audio/2a4ddd8740cf.mp3" },
+    { word: "シルク", romaji: "shiruku", meaning: "絲綢", audioUrl: "assets/audio/9fcf66bcb63c.mp3" },
+    { word: "シナモン", romaji: "shinamon", meaning: "肉桂", audioUrl: "assets/audio/4173e237886c.mp3" },
+    { word: "シリーズ", romaji: "shiriizu", meaning: "系列", audioUrl: "assets/audio/593c55136d82.mp3" }
   ]},
   { character: "ス", romaji: "su", type: "katakana", category: "seion", audioUrl: "assets/audio/4df8398708ab.mp3", exampleWords: [
     { word: "スープ", romaji: "suupu", meaning: "湯", audioUrl: "assets/audio/562296554811.mp3" },
-    { word: "スカート", romaji: "sukaato", meaning: "裙子", audioUrl: "assets/audio/6fb93ec6c83f.mp3" }
+    { word: "スカート", romaji: "sukaato", meaning: "裙子", audioUrl: "assets/audio/6fb93ec6c83f.mp3" },
+    { word: "スキー", romaji: "sukii", meaning: "滑雪", audioUrl: "assets/audio/4c4a995e96a3.mp3" },
+    { word: "スイカ", romaji: "suika", meaning: "西瓜", audioUrl: "assets/audio/5eaedaa221b4.mp3" },
+    { word: "スプーン", romaji: "supuun", meaning: "湯匙", audioUrl: "assets/audio/7b890f2a0d04.mp3" },
+    { word: "スタジオ", romaji: "sutajio", meaning: "攝影棚", audioUrl: "assets/audio/fc8540eaaf47.mp3" },
+    { word: "ストロー", romaji: "sutoroo", meaning: "吸管", audioUrl: "assets/audio/d576164c8709.mp3" },
+    { word: "スニーカー", romaji: "suniikaa", meaning: "運動鞋", audioUrl: "assets/audio/f56b9c47c7b9.mp3" },
+    { word: "スイッチ", romaji: "suicchi", meaning: "開關", audioUrl: "assets/audio/b3a79104b385.mp3" },
+    { word: "スポーツ", romaji: "supootsu", meaning: "運動", audioUrl: "assets/audio/fa5e8912c738.mp3" }
   ]},
   { character: "セ", romaji: "se", type: "katakana", category: "seion", audioUrl: "assets/audio/825cec98c430.mp3", exampleWords: [
     { word: "セーター", romaji: "seetaa", meaning: "毛衣", audioUrl: "assets/audio/0fbaf7026687.mp3" },
-    { word: "セール", romaji: "seeru", meaning: "特賣", audioUrl: "assets/audio/536c40f98792.mp3" }
+    { word: "セール", romaji: "seeru", meaning: "特賣", audioUrl: "assets/audio/536c40f98792.mp3" },
+    { word: "セロテープ", romaji: "serotepu", meaning: "透明膠帶", audioUrl: "assets/audio/268f11704c44.mp3" },
+    { word: "セミナー", romaji: "seminaa", meaning: "研討會", audioUrl: "assets/audio/ef0d57f26a39.mp3" },
+    { word: "センス", romaji: "sensu", meaning: "品味", audioUrl: "assets/audio/8e5e7fe8b745.mp3" },
+    { word: "セット", romaji: "setto", meaning: "套組", audioUrl: "assets/audio/4f70eee769de.mp3" },
+    { word: "セロリ", romaji: "serori", meaning: "芹菜", audioUrl: "assets/audio/38c5480bd9df.mp3" },
+    { word: "セメント", romaji: "semento", meaning: "水泥", audioUrl: "assets/audio/94a3dd2e371e.mp3" },
+    { word: "セキュリティ", romaji: "sekyuritii", meaning: "安全", audioUrl: "assets/audio/81b9e6929d22.mp3" },
+    { word: "センター", romaji: "sentaa", meaning: "中心", audioUrl: "assets/audio/13b32f26115b.mp3" }
   ]},
   { character: "ソ", romaji: "so", type: "katakana", category: "seion", audioUrl: "assets/audio/7394858d1c1b.mp3", exampleWords: [
     { word: "ソース", romaji: "soosu", meaning: "醬汁", audioUrl: "assets/audio/36759ebf452e.mp3" },
-    { word: "ソファ", romaji: "sofa", meaning: "沙發", audioUrl: "assets/audio/2344234a7152.mp3" }
+    { word: "ソファ", romaji: "sofa", meaning: "沙發", audioUrl: "assets/audio/2344234a7152.mp3" },
+    { word: "ソーセージ", romaji: "sooseeji", meaning: "香腸", audioUrl: "assets/audio/9977e282eb6a.mp3" },
+    { word: "ソックス", romaji: "sokkusu", meaning: "短襪", audioUrl: "assets/audio/f2e98e804bfb.mp3" },
+    { word: "ソロ", romaji: "soro", meaning: "獨奏", audioUrl: "assets/audio/c599b21cfb4c.mp3" },
+    { word: "ソナタ", romaji: "sonata", meaning: "奏鳴曲", audioUrl: "assets/audio/de241afc99cd.mp3" },
+    { word: "ソウル", romaji: "souru", meaning: "首爾", audioUrl: "assets/audio/6ee3c19e08e1.mp3" },
+    { word: "ソフト", romaji: "sofuto", meaning: "軟的", audioUrl: "assets/audio/31a32890887e.mp3" },
+    { word: "ソーダ", romaji: "sooda", meaning: "蘇打", audioUrl: "assets/audio/d87eb9c22dc0.mp3" },
+    { word: "ソムリエ", romaji: "somurie", meaning: "侍酒師", audioUrl: "assets/audio/196d7f056cd8.mp3" }
   ]},
   { character: "タ", romaji: "ta", type: "katakana", category: "seion", audioUrl: "assets/audio/056cfad24eb2.mp3", exampleWords: [
     { word: "タオル", romaji: "taoru", meaning: "毛巾", audioUrl: "assets/audio/ab3ea82f2cad.mp3" },
-    { word: "タイヤ", romaji: "taiya", meaning: "輪胎", audioUrl: "assets/audio/dfcefda8afb1.mp3" }
+    { word: "タイヤ", romaji: "taiya", meaning: "輪胎", audioUrl: "assets/audio/dfcefda8afb1.mp3" },
+    { word: "タイム", romaji: "taimu", meaning: "時間", audioUrl: "assets/audio/e03dc363e493.mp3" },
+    { word: "タイトル", romaji: "taitoru", meaning: "標題", audioUrl: "assets/audio/47b4753f220d.mp3" },
+    { word: "タンク", romaji: "tanku", meaning: "水箱", audioUrl: "assets/audio/75fdb9f9db5c.mp3" },
+    { word: "タワー", romaji: "tawaa", meaning: "塔", audioUrl: "assets/audio/5b7b361ba342.mp3" },
+    { word: "タイプ", romaji: "taipu", meaning: "類型", audioUrl: "assets/audio/3fc53d516938.mp3" },
+    { word: "タンス", romaji: "tansu", meaning: "衣櫃", audioUrl: "assets/audio/809f37b67ace.mp3" },
+    { word: "タバコ", romaji: "tabako", meaning: "香菸", audioUrl: "assets/audio/7ac1457c9543.mp3" },
+    { word: "タクシー", romaji: "takushii", meaning: "計程車", audioUrl: "assets/audio/efd84ccbf402.mp3" }
   ]},
   { character: "チ", romaji: "chi", type: "katakana", category: "seion", audioUrl: "assets/audio/7e62c71ff6cf.mp3", exampleWords: [
     { word: "チーズ", romaji: "chiizu", meaning: "起司", audioUrl: "assets/audio/32c454c2e582.mp3" },
-    { word: "チケット", romaji: "chiketto", meaning: "票券", audioUrl: "assets/audio/3549da88529b.mp3" }
+    { word: "チケット", romaji: "chiketto", meaning: "票券", audioUrl: "assets/audio/3549da88529b.mp3" },
+    { word: "チーム", romaji: "chiimu", meaning: "團隊", audioUrl: "assets/audio/d873d27b1c25.mp3" },
+    { word: "チップ", romaji: "chippu", meaning: "小費", audioUrl: "assets/audio/3f5e52f8355c.mp3" },
+    { word: "チワワ", romaji: "chiwawa", meaning: "吉娃娃", audioUrl: "assets/audio/093c5cf1b835.mp3" },
+    { word: "チーター", romaji: "chiitaa", meaning: "獵豹", audioUrl: "assets/audio/debc70ae8e94.mp3" },
+    { word: "チキン", romaji: "chikin", meaning: "雞肉", audioUrl: "assets/audio/41c3decf7d23.mp3" },
+    { word: "チラシ", romaji: "chirashi", meaning: "傳單", audioUrl: "assets/audio/ff3eb98bd6bd.mp3" },
+    { word: "チマキ", romaji: "chimaki", meaning: "粽子", audioUrl: "assets/audio/a59027bfe5af.mp3" },
+    { word: "チアリーダー", romaji: "chiariidaa", meaning: "啦啦隊員", audioUrl: "assets/audio/1fe8558fd940.mp3" }
   ]},
   { character: "ツ", romaji: "tsu", type: "katakana", category: "seion", audioUrl: "assets/audio/ee5fe18a7c76.mp3", exampleWords: [
     { word: "ツアー", romaji: "tsuaa", meaning: "旅遊行程", audioUrl: "assets/audio/ae0748603257.mp3" },
-    { word: "ツナ", romaji: "tsuna", meaning: "鮪魚", audioUrl: "assets/audio/8d7330c95442.mp3" }
+    { word: "ツナ", romaji: "tsuna", meaning: "鮪魚", audioUrl: "assets/audio/8d7330c95442.mp3" },
+    { word: "ツール", romaji: "tsuuru", meaning: "工具", audioUrl: "assets/audio/57863d25a266.mp3" },
+    { word: "ツイン", romaji: "tsuin", meaning: "雙人", audioUrl: "assets/audio/461c3388070b.mp3" },
+    { word: "ツタ", romaji: "tsuta", meaning: "藤蔓", audioUrl: "assets/audio/52a80bbb01a5.mp3" },
+    { word: "ツバメ", romaji: "tsubame", meaning: "燕子", audioUrl: "assets/audio/240ff044492f.mp3" },
+    { word: "ツリー", romaji: "tsurii", meaning: "樹", audioUrl: "assets/audio/75cb6e9e935d.mp3" },
+    { word: "ツボ", romaji: "tsubo", meaning: "穴道", audioUrl: "assets/audio/6f70390bbed6.mp3" },
+    { word: "ミツバチ", romaji: "mitsubachi", meaning: "蜜蜂", audioUrl: "assets/audio/788a11c85926.mp3" },
+    { word: "ヒツジ", romaji: "hitsuji", meaning: "羊", audioUrl: "assets/audio/5382cae9db8a.mp3" }
   ]},
   { character: "テ", romaji: "te", type: "katakana", category: "seion", audioUrl: "assets/audio/8996011e5796.mp3", exampleWords: [
     { word: "テレビ", romaji: "terebi", meaning: "電視", audioUrl: "assets/audio/3e5b741313bc.mp3" },
-    { word: "テスト", romaji: "tesuto", meaning: "測驗", audioUrl: "assets/audio/63b560db8849.mp3" }
+    { word: "テスト", romaji: "tesuto", meaning: "測驗", audioUrl: "assets/audio/63b560db8849.mp3" },
+    { word: "テーブル", romaji: "teeburu", meaning: "桌子", audioUrl: "assets/audio/ad4232da13b0.mp3" },
+    { word: "テニス", romaji: "tenisu", meaning: "網球", audioUrl: "assets/audio/5f420bb5eb79.mp3" },
+    { word: "テープ", romaji: "teepu", meaning: "膠帶", audioUrl: "assets/audio/199f0632b83c.mp3" },
+    { word: "テキスト", romaji: "tekisuto", meaning: "課本", audioUrl: "assets/audio/eab6741c0f59.mp3" },
+    { word: "テント", romaji: "tento", meaning: "帳篷", audioUrl: "assets/audio/d2ba985c6460.mp3" },
+    { word: "テーマ", romaji: "teema", meaning: "主題", audioUrl: "assets/audio/4561c17e3b38.mp3" },
+    { word: "テロ", romaji: "tero", meaning: "恐怖行動", audioUrl: "assets/audio/fb3ab7e415aa.mp3" },
+    { word: "テラス", romaji: "terasu", meaning: "露台", audioUrl: "assets/audio/64bbf3946807.mp3" }
   ]},
   { character: "ト", romaji: "to", type: "katakana", category: "seion", audioUrl: "assets/audio/d729bd2b2767.mp3", exampleWords: [
     { word: "トマト", romaji: "tomato", meaning: "番茄", audioUrl: "assets/audio/88f91799ac4c.mp3" },
-    { word: "トイレ", romaji: "toire", meaning: "廁所", audioUrl: "assets/audio/4bdd080a827c.mp3" }
+    { word: "トイレ", romaji: "toire", meaning: "廁所", audioUrl: "assets/audio/4bdd080a827c.mp3" },
+    { word: "トラック", romaji: "torakku", meaning: "卡車", audioUrl: "assets/audio/590c50ab363b.mp3" },
+    { word: "トンネル", romaji: "tonneru", meaning: "隧道", audioUrl: "assets/audio/7bb6a33fce58.mp3" },
+    { word: "トースト", romaji: "toosuto", meaning: "吐司", audioUrl: "assets/audio/69ca793b2bbc.mp3" },
+    { word: "トランプ", romaji: "toranpu", meaning: "撲克牌", audioUrl: "assets/audio/0a3f1396f6e0.mp3" },
+    { word: "トナカイ", romaji: "tonakai", meaning: "馴鹿", audioUrl: "assets/audio/f2f07ffea038.mp3" },
+    { word: "トロフィー", romaji: "torofii", meaning: "獎盃", audioUrl: "assets/audio/a9089ddb50bf.mp3" },
+    { word: "トカゲ", romaji: "tokage", meaning: "蜥蜴", audioUrl: "assets/audio/76870c7e142f.mp3" },
+    { word: "トング", romaji: "tongu", meaning: "食物夾", audioUrl: "assets/audio/5e8ebcf790b9.mp3" }
   ]},
   { character: "ナ", romaji: "na", type: "katakana", category: "seion", audioUrl: "assets/audio/8f67916a925b.mp3", exampleWords: [
     { word: "ナイフ", romaji: "naifu", meaning: "刀子", audioUrl: "assets/audio/051e8f938739.mp3" },
-    { word: "ナプキン", romaji: "napukin", meaning: "餐巾", audioUrl: "assets/audio/5e933efc81d6.mp3" }
+    { word: "ナプキン", romaji: "napukin", meaning: "餐巾", audioUrl: "assets/audio/5e933efc81d6.mp3" },
+    { word: "ナビ", romaji: "nabi", meaning: "導航", audioUrl: "assets/audio/c1aa0a7d0a63.mp3" },
+    { word: "ナッツ", romaji: "nattsu", meaning: "堅果", audioUrl: "assets/audio/07b3cda873ef.mp3" },
+    { word: "ナース", romaji: "naasu", meaning: "護士", audioUrl: "assets/audio/9be373a67afd.mp3" },
+    { word: "ナイロン", romaji: "nairon", meaning: "尼龍", audioUrl: "assets/audio/81ca1b6cf2e1.mp3" },
+    { word: "ナンバー", romaji: "nanbaa", meaning: "號碼", audioUrl: "assets/audio/0b0b26867771.mp3" },
+    { word: "ナポリタン", romaji: "naporitan", meaning: "拿坡里義大利麵", audioUrl: "assets/audio/00228953a2eb.mp3" },
+    { word: "バナナ", romaji: "banana", meaning: "香蕉", audioUrl: "assets/audio/5a57ba84695f.mp3" },
+    { word: "カナダ", romaji: "kanada", meaning: "加拿大", audioUrl: "assets/audio/73266ed7c3d5.mp3" }
   ]},
   { character: "ニ", romaji: "ni", type: "katakana", category: "seion", audioUrl: "assets/audio/d8a8e4205aa7.mp3", exampleWords: [
     { word: "ニット", romaji: "nitto", meaning: "針織衫", audioUrl: "assets/audio/e3cd37ffc466.mp3" },
-    { word: "テニス", romaji: "tenisu", meaning: "網球", audioUrl: "assets/audio/5f420bb5eb79.mp3" }
+    { word: "テニス", romaji: "tenisu", meaning: "網球", audioUrl: "assets/audio/5f420bb5eb79.mp3" },
+    { word: "ニンジン", romaji: "ninjin", meaning: "胡蘿蔔", audioUrl: "assets/audio/b1007150288e.mp3" },
+    { word: "ニックネーム", romaji: "nikkuneemu", meaning: "綽號", audioUrl: "assets/audio/6e56ebe58f06.mp3" },
+    { word: "ニス", romaji: "nisu", meaning: "亮光漆", audioUrl: "assets/audio/0a7bcf274028.mp3" },
+    { word: "マニア", romaji: "mania", meaning: "迷", audioUrl: "assets/audio/85fefa12710e.mp3" },
+    { word: "コンビニ", romaji: "konbini", meaning: "便利商店", audioUrl: "assets/audio/6dc0f603699b.mp3" },
+    { word: "ユニフォーム", romaji: "yunifoomu", meaning: "制服", audioUrl: "assets/audio/7552a2637073.mp3" },
+    { word: "アニメ", romaji: "anime", meaning: "動畫", audioUrl: "assets/audio/70092af8e575.mp3" },
+    { word: "カーニバル", romaji: "kaanibaru", meaning: "嘉年華", audioUrl: "assets/audio/73fc63e0529a.mp3" }
   ]},
   { character: "ヌ", romaji: "nu", type: "katakana", category: "seion", audioUrl: "assets/audio/065ebce83a18.mp3", exampleWords: [
     { word: "カヌー", romaji: "kanuu", meaning: "獨木舟", audioUrl: "assets/audio/a6d8286ced92.mp3" },
-    { word: "ヌードル", romaji: "nuudoru", meaning: "麵條", audioUrl: "assets/audio/cad29b29177b.mp3" }
+    { word: "ヌードル", romaji: "nuudoru", meaning: "麵條", audioUrl: "assets/audio/cad29b29177b.mp3" },
+    { word: "イヌ", romaji: "inu", meaning: "狗", audioUrl: "assets/audio/cbdb67a235e9.mp3" },
+    { word: "ヌガー", romaji: "nugaa", meaning: "牛軋糖", audioUrl: "assets/audio/e5bd9e709a1b.mp3" },
+    { word: "ヌートリア", romaji: "nuutoria", meaning: "河狸鼠", audioUrl: "assets/audio/df548f14f653.mp3" },
+    { word: "ヌンチャク", romaji: "nunchaku", meaning: "雙節棍", audioUrl: "assets/audio/87f640368092.mp3" },
+    { word: "ヌノ", romaji: "nuno", meaning: "布", audioUrl: "assets/audio/04a85c5fed18.mp3" },
+    { word: "ヌル", romaji: "nuru", meaning: "塗", audioUrl: "assets/audio/43e7ff904ac3.mp3" },
+    { word: "ヌク", romaji: "nuku", meaning: "拔出", audioUrl: "assets/audio/c6f2e5be18df.mp3" },
+    { word: "ヌマ", romaji: "numa", meaning: "沼澤", audioUrl: "assets/audio/19e2b2abeab0.mp3" }
   ]},
   { character: "ネ", romaji: "ne", type: "katakana", category: "seion", audioUrl: "assets/audio/edc16abe75a1.mp3", exampleWords: [
     { word: "ネクタイ", romaji: "nekutai", meaning: "領帶", audioUrl: "assets/audio/8d4ce1616a36.mp3" },
-    { word: "ネックレス", romaji: "nekkuresu", meaning: "項鍊", audioUrl: "assets/audio/fb90387fa64f.mp3" }
+    { word: "ネックレス", romaji: "nekkuresu", meaning: "項鍊", audioUrl: "assets/audio/fb90387fa64f.mp3" },
+    { word: "ネット", romaji: "netto", meaning: "網路", audioUrl: "assets/audio/2339adb8d9ba.mp3" },
+    { word: "ネオン", romaji: "neon", meaning: "霓虹燈", audioUrl: "assets/audio/dfdb2f163619.mp3" },
+    { word: "ネジ", romaji: "neji", meaning: "螺絲", audioUrl: "assets/audio/e9fa81f8bf64.mp3" },
+    { word: "ネズミ", romaji: "nezumi", meaning: "老鼠", audioUrl: "assets/audio/36ca2dff0ac0.mp3" },
+    { word: "ネイル", romaji: "neiru", meaning: "美甲", audioUrl: "assets/audio/3e978ec3b31d.mp3" },
+    { word: "ネガティブ", romaji: "negatibu", meaning: "消極的", audioUrl: "assets/audio/5f2495483f19.mp3" },
+    { word: "ハネムーン", romaji: "hanemuun", meaning: "蜜月", audioUrl: "assets/audio/66004565e4a3.mp3" },
+    { word: "カーネーション", romaji: "kaaneeshon", meaning: "康乃馨", audioUrl: "assets/audio/19811c52ee85.mp3" }
   ]},
   { character: "ノ", romaji: "no", type: "katakana", category: "seion", audioUrl: "assets/audio/6c807d0ae2cd.mp3", exampleWords: [
     { word: "ノート", romaji: "nooto", meaning: "筆記本", audioUrl: "assets/audio/ac3e6d2e7121.mp3" },
-    { word: "ノック", romaji: "nokku", meaning: "敲門", audioUrl: "assets/audio/81be9ab9dfa9.mp3" }
+    { word: "ノック", romaji: "nokku", meaning: "敲門", audioUrl: "assets/audio/81be9ab9dfa9.mp3" },
+    { word: "ノイズ", romaji: "noizu", meaning: "噪音", audioUrl: "assets/audio/1d8fdcff628e.mp3" },
+    { word: "ノルマ", romaji: "noruma", meaning: "業績指標", audioUrl: "assets/audio/72738d0c8bce.mp3" },
+    { word: "ノミ", romaji: "nomi", meaning: "跳蚤", audioUrl: "assets/audio/3141be5284a2.mp3" },
+    { word: "ノーベル", romaji: "nooberu", meaning: "諾貝爾", audioUrl: "assets/audio/07cac1c0c7ef.mp3" },
+    { word: "ピアノ", romaji: "piano", meaning: "鋼琴", audioUrl: "assets/audio/64c024120119.mp3" },
+    { word: "カジノ", romaji: "kajino", meaning: "賭場", audioUrl: "assets/audio/4be289f6e2c2.mp3" },
+    { word: "キモノ", romaji: "kimono", meaning: "和服", audioUrl: "assets/audio/b8b0b8d5f045.mp3" },
+    { word: "テクノ", romaji: "tekuno", meaning: "電子舞曲", audioUrl: "assets/audio/2b947eb72849.mp3" }
   ]},
   { character: "ハ", romaji: "ha", type: "katakana", category: "seion", audioUrl: "assets/audio/35104655d4d6.mp3", exampleWords: [
     { word: "ハンバーガー", romaji: "hanbaagaa", meaning: "漢堡", audioUrl: "assets/audio/cba9cd9ee9e3.mp3" },
-    { word: "ハム", romaji: "hamu", meaning: "火腿", audioUrl: "assets/audio/a489c43fb9a7.mp3" }
+    { word: "ハム", romaji: "hamu", meaning: "火腿", audioUrl: "assets/audio/a489c43fb9a7.mp3" },
+    { word: "ハート", romaji: "haato", meaning: "心型", audioUrl: "assets/audio/0f4b618a80c1.mp3" },
+    { word: "ハンカチ", romaji: "hankachi", meaning: "手帕", audioUrl: "assets/audio/a1737936a70d.mp3" },
+    { word: "ハチ", romaji: "hachi", meaning: "蜜蜂", audioUrl: "assets/audio/69f43fca47fb.mp3" },
+    { word: "ハイキング", romaji: "haikingu", meaning: "健行", audioUrl: "assets/audio/ceeb70764327.mp3" },
+    { word: "ハロウィン", romaji: "harowin", meaning: "萬聖節", audioUrl: "assets/audio/15af117d0572.mp3" },
+    { word: "ハンガー", romaji: "hangaa", meaning: "衣架", audioUrl: "assets/audio/36ab64f798cc.mp3" },
+    { word: "ハーモニカ", romaji: "haamonika", meaning: "口琴", audioUrl: "assets/audio/1b275bff8bab.mp3" },
+    { word: "ハムスター", romaji: "hamusutaa", meaning: "倉鼠", audioUrl: "assets/audio/51b2e0365abc.mp3" }
   ]},
   { character: "ヒ", romaji: "hi", type: "katakana", category: "seion", audioUrl: "assets/audio/9da359d5199d.mp3", exampleWords: [
     { word: "ヒーター", romaji: "hiitaa", meaning: "暖爐", audioUrl: "assets/audio/55883b0a431e.mp3" },
-    { word: "ヒント", romaji: "hinto", meaning: "提示", audioUrl: "assets/audio/faa6e701757a.mp3" }
+    { word: "ヒント", romaji: "hinto", meaning: "提示", audioUrl: "assets/audio/faa6e701757a.mp3" },
+    { word: "ヒーロー", romaji: "hiiroo", meaning: "英雄", audioUrl: "assets/audio/fea1d45740ef.mp3" },
+    { word: "ヒツジ", romaji: "hitsuji", meaning: "羊", audioUrl: "assets/audio/5382cae9db8a.mp3" },
+    { word: "ヒヨコ", romaji: "hiyoko", meaning: "小雞", audioUrl: "assets/audio/59ac2a6d0497.mp3" },
+    { word: "ヒステリー", romaji: "hisuterii", meaning: "歇斯底里", audioUrl: "assets/audio/a9022becd891.mp3" },
+    { word: "ヒップホップ", romaji: "hippuhoppu", meaning: "嘻哈", audioUrl: "assets/audio/f69a21c0c66f.mp3" },
+    { word: "ヒマワリ", romaji: "himawari", meaning: "向日葵", audioUrl: "assets/audio/af6005e66f29.mp3" },
+    { word: "ヒール", romaji: "hiiru", meaning: "高跟鞋", audioUrl: "assets/audio/ac4117e7fa57.mp3" },
+    { word: "ヒゲ", romaji: "hige", meaning: "鬍鬚", audioUrl: "assets/audio/0d36e99227b6.mp3" }
   ]},
   { character: "フ", romaji: "fu", type: "katakana", category: "seion", audioUrl: "assets/audio/c2fa87c3ddd2.mp3", exampleWords: [
     { word: "フォーク", romaji: "fooku", meaning: "叉子", audioUrl: "assets/audio/664380bd2dbd.mp3" },
-    { word: "フルーツ", romaji: "furuutsu", meaning: "水果", audioUrl: "assets/audio/858be1ff8d87.mp3" }
+    { word: "フルーツ", romaji: "furuutsu", meaning: "水果", audioUrl: "assets/audio/858be1ff8d87.mp3" },
+    { word: "フライパン", romaji: "furaipan", meaning: "平底鍋", audioUrl: "assets/audio/8c1616b49c48.mp3" },
+    { word: "フォルダ", romaji: "foruda", meaning: "資料夾", audioUrl: "assets/audio/b589f17c7b78.mp3" },
+    { word: "フットボール", romaji: "futtobooru", meaning: "美式足球", audioUrl: "assets/audio/9bcd2a24ef7f.mp3" },
+    { word: "フランス", romaji: "furansu", meaning: "法國", audioUrl: "assets/audio/55b4e062f966.mp3" },
+    { word: "フィルム", romaji: "firumu", meaning: "底片", audioUrl: "assets/audio/929226ba4118.mp3" },
+    { word: "フェリー", romaji: "ferii", meaning: "渡輪", audioUrl: "assets/audio/996f5d3e4b37.mp3" },
+    { word: "フルート", romaji: "furuuto", meaning: "長笛", audioUrl: "assets/audio/a8993e2ae600.mp3" },
+    { word: "フリーター", romaji: "furiitaa", meaning: "飛特族", audioUrl: "assets/audio/9f35e57db1fb.mp3" }
   ]},
   { character: "ヘ", romaji: "he", type: "katakana", category: "seion", audioUrl: "assets/audio/5cf428be4474.mp3", exampleWords: [
     { word: "ヘリコプター", romaji: "herikoputaa", meaning: "直升機", audioUrl: "assets/audio/41c6b4546e68.mp3" },
-    { word: "ヘルメット", romaji: "herumetto", meaning: "安全帽", audioUrl: "assets/audio/f6a3e8ff8387.mp3" }
+    { word: "ヘルメット", romaji: "herumetto", meaning: "安全帽", audioUrl: "assets/audio/f6a3e8ff8387.mp3" },
+    { word: "ヘア", romaji: "hea", meaning: "頭髮", audioUrl: "assets/audio/8fe692754cd8.mp3" },
+    { word: "ヘッドホン", romaji: "heddohon", meaning: "耳機", audioUrl: "assets/audio/17bb819b07c1.mp3" },
+    { word: "ヘビ", romaji: "hebi", meaning: "蛇", audioUrl: "assets/audio/5ec056f8d21c.mp3" },
+    { word: "ヘソ", romaji: "heso", meaning: "肚臍", audioUrl: "assets/audio/3b25cc5295f5.mp3" },
+    { word: "ヘルシー", romaji: "herushii", meaning: "健康的", audioUrl: "assets/audio/b7904018be51.mp3" },
+    { word: "ヘクタール", romaji: "hekutaaru", meaning: "公頃", audioUrl: "assets/audio/577d733c42cc.mp3" },
+    { word: "ヘディング", romaji: "hedingu", meaning: "頭槌", audioUrl: "assets/audio/d37b5e43b455.mp3" },
+    { word: "ヘルパー", romaji: "herupaa", meaning: "看護人員", audioUrl: "assets/audio/9a427d752c13.mp3" }
   ]},
   { character: "ホ", romaji: "ho", type: "katakana", category: "seion", audioUrl: "assets/audio/41a11f66f540.mp3", exampleWords: [
     { word: "ホテル", romaji: "hoteru", meaning: "飯店", audioUrl: "assets/audio/6f0b069faec6.mp3" },
-    { word: "ホッチキス", romaji: "hocchikisu", meaning: "訂書機", audioUrl: "assets/audio/fd6d7710e745.mp3" }
+    { word: "ホッチキス", romaji: "hocchikisu", meaning: "訂書機", audioUrl: "assets/audio/fd6d7710e745.mp3" },
+    { word: "ホーム", romaji: "hoomu", meaning: "月台", audioUrl: "assets/audio/ed28cf13bde2.mp3" },
+    { word: "ホラー", romaji: "horaa", meaning: "恐怖片", audioUrl: "assets/audio/1dec9772cd49.mp3" },
+    { word: "ホッケー", romaji: "hokkee", meaning: "曲棍球", audioUrl: "assets/audio/e93b6f9d4627.mp3" },
+    { word: "ホタル", romaji: "hotaru", meaning: "螢火蟲", audioUrl: "assets/audio/ef76207ae3d0.mp3" },
+    { word: "ホームラン", romaji: "hoomuran", meaning: "全壘打", audioUrl: "assets/audio/1ec656ba85e6.mp3" },
+    { word: "ホスト", romaji: "hosuto", meaning: "主持人", audioUrl: "assets/audio/bd491d9e219f.mp3" },
+    { word: "ホワイト", romaji: "howaito", meaning: "白色", audioUrl: "assets/audio/70952919cf78.mp3" },
+    { word: "ホルモン", romaji: "horumon", meaning: "荷爾蒙", audioUrl: "assets/audio/5e31c58bc994.mp3" }
   ]},
   { character: "マ", romaji: "ma", type: "katakana", category: "seion", audioUrl: "assets/audio/55d42f593ce9.mp3", exampleWords: [
     { word: "マスク", romaji: "masuku", meaning: "口罩", audioUrl: "assets/audio/2691c20d4232.mp3" },
-    { word: "マヨネーズ", romaji: "mayoneezu", meaning: "美乃滋", audioUrl: "assets/audio/5f0ba38697d0.mp3" }
+    { word: "マヨネーズ", romaji: "mayoneezu", meaning: "美乃滋", audioUrl: "assets/audio/5f0ba38697d0.mp3" },
+    { word: "マンション", romaji: "manshon", meaning: "公寓大廈", audioUrl: "assets/audio/235390f12257.mp3" },
+    { word: "マラソン", romaji: "marason", meaning: "馬拉松", audioUrl: "assets/audio/bc3cb2a8d4a8.mp3" },
+    { word: "マジック", romaji: "majikku", meaning: "魔術", audioUrl: "assets/audio/2ead0becf6e8.mp3" },
+    { word: "マット", romaji: "matto", meaning: "墊子", audioUrl: "assets/audio/3e87278071ae.mp3" },
+    { word: "マフラー", romaji: "mafuraa", meaning: "圍巾", audioUrl: "assets/audio/0e5c44b578d1.mp3" },
+    { word: "マイク", romaji: "maiku", meaning: "麥克風", audioUrl: "assets/audio/29594d9c174e.mp3" },
+    { word: "マーケット", romaji: "maaketto", meaning: "市場", audioUrl: "assets/audio/c74ca5816a30.mp3" },
+    { word: "マグロ", romaji: "maguro", meaning: "鮪魚", audioUrl: "assets/audio/6c075fde5427.mp3" }
   ]},
   { character: "ミ", romaji: "mi", type: "katakana", category: "seion", audioUrl: "assets/audio/651d85849d50.mp3", exampleWords: [
     { word: "ミルク", romaji: "miruku", meaning: "牛奶", audioUrl: "assets/audio/ad3aa4bf97f2.mp3" },
-    { word: "ミラー", romaji: "miraa", meaning: "鏡子", audioUrl: "assets/audio/07cf2d0cf6d6.mp3" }
+    { word: "ミラー", romaji: "miraa", meaning: "鏡子", audioUrl: "assets/audio/07cf2d0cf6d6.mp3" },
+    { word: "ミサイル", romaji: "misairu", meaning: "飛彈", audioUrl: "assets/audio/8a7227af9eac.mp3" },
+    { word: "ミシン", romaji: "mishin", meaning: "縫紉機", audioUrl: "assets/audio/6ba9b7bf3c9d.mp3" },
+    { word: "ミス", romaji: "misu", meaning: "失誤", audioUrl: "assets/audio/edfe868e849c.mp3" },
+    { word: "ミイラ", romaji: "miira", meaning: "木乃伊", audioUrl: "assets/audio/061cf1cc4a5f.mp3" },
+    { word: "ミント", romaji: "minto", meaning: "薄荷", audioUrl: "assets/audio/0cb5599c7f2f.mp3" },
+    { word: "ミキサー", romaji: "mikisaa", meaning: "果汁機", audioUrl: "assets/audio/61f92a39b5b0.mp3" },
+    { word: "ミツバチ", romaji: "mitsubachi", meaning: "蜜蜂", audioUrl: "assets/audio/788a11c85926.mp3" },
+    { word: "ミラクル", romaji: "mirakuru", meaning: "奇蹟", audioUrl: "assets/audio/38f52f7b0a33.mp3" }
   ]},
   { character: "ム", romaji: "mu", type: "katakana", category: "seion", audioUrl: "assets/audio/c6abfe263593.mp3", exampleWords: [
     { word: "ムード", romaji: "muudo", meaning: "氣氛", audioUrl: "assets/audio/c9d4e1dac93f.mp3" },
-    { word: "ゴム", romaji: "gomu", meaning: "橡膠", audioUrl: "assets/audio/47f053df1c9e.mp3" }
+    { word: "ゴム", romaji: "gomu", meaning: "橡膠", audioUrl: "assets/audio/47f053df1c9e.mp3" },
+    { word: "ドラム", romaji: "doramu", meaning: "鼓", audioUrl: "assets/audio/753f76e87b07.mp3" },
+    { word: "アルバム", romaji: "arubamu", meaning: "相簿", audioUrl: "assets/audio/d720ac115b29.mp3" },
+    { word: "ハム", romaji: "hamu", meaning: "火腿", audioUrl: "assets/audio/a489c43fb9a7.mp3" },
+    { word: "チーム", romaji: "chiimu", meaning: "團隊", audioUrl: "assets/audio/d873d27b1c25.mp3" },
+    { word: "ホーム", romaji: "hoomu", meaning: "月台", audioUrl: "assets/audio/ed28cf13bde2.mp3" },
+    { word: "ムカデ", romaji: "mukade", meaning: "蜈蚣", audioUrl: "assets/audio/9d53ff2da562.mp3" },
+    { word: "ハネムーン", romaji: "hanemuun", meaning: "蜜月", audioUrl: "assets/audio/66004565e4a3.mp3" },
+    { word: "システム", romaji: "shisutemu", meaning: "系統", audioUrl: "assets/audio/b3d83cd9d956.mp3" }
   ]},
   { character: "メ", romaji: "me", type: "katakana", category: "seion", audioUrl: "assets/audio/cfc3325ef061.mp3", exampleWords: [
     { word: "メニュー", romaji: "menyuu", meaning: "菜單", audioUrl: "assets/audio/8f99b5f7c588.mp3" },
-    { word: "メモ", romaji: "memo", meaning: "備忘錄", audioUrl: "assets/audio/9060a06d59ff.mp3" }
+    { word: "メモ", romaji: "memo", meaning: "備忘錄", audioUrl: "assets/audio/9060a06d59ff.mp3" },
+    { word: "メール", romaji: "meeru", meaning: "電子郵件", audioUrl: "assets/audio/32ed60ff9f0c.mp3" },
+    { word: "メダル", romaji: "medaru", meaning: "獎牌", audioUrl: "assets/audio/0a97acd17464.mp3" },
+    { word: "メロン", romaji: "meron", meaning: "哈密瓜", audioUrl: "assets/audio/16acc50bb9a9.mp3" },
+    { word: "メガネ", romaji: "megane", meaning: "眼鏡", audioUrl: "assets/audio/bc1a2abb16e0.mp3" },
+    { word: "メートル", romaji: "meetoru", meaning: "公尺", audioUrl: "assets/audio/daa50ee18b1d.mp3" },
+    { word: "メンバー", romaji: "menbaa", meaning: "成員", audioUrl: "assets/audio/b3085a2dbe76.mp3" },
+    { word: "メロディー", romaji: "merodii", meaning: "旋律", audioUrl: "assets/audio/cb03da8ddea0.mp3" },
+    { word: "メイク", romaji: "meiku", meaning: "化妝", audioUrl: "assets/audio/fba47fcc8ed9.mp3" }
   ]},
   { character: "モ", romaji: "mo", type: "katakana", category: "seion", audioUrl: "assets/audio/577210255a86.mp3", exampleWords: [
     { word: "モデル", romaji: "moderu", meaning: "模特兒", audioUrl: "assets/audio/1e20dd673d7a.mp3" },
-    { word: "モーター", romaji: "mootaa", meaning: "馬達", audioUrl: "assets/audio/79642e5e7ef9.mp3" }
+    { word: "モーター", romaji: "mootaa", meaning: "馬達", audioUrl: "assets/audio/79642e5e7ef9.mp3" },
+    { word: "モップ", romaji: "moppu", meaning: "拖把", audioUrl: "assets/audio/801a77077661.mp3" },
+    { word: "モノレール", romaji: "monoreeru", meaning: "單軌電車", audioUrl: "assets/audio/8e39bd0f5fdf.mp3" },
+    { word: "モスク", romaji: "mosuku", meaning: "清真寺", audioUrl: "assets/audio/c2f8b1fa7073.mp3" },
+    { word: "モルモット", romaji: "morumotto", meaning: "天竺鼠", audioUrl: "assets/audio/7e283298430e.mp3" },
+    { word: "モーニング", romaji: "mooningu", meaning: "早晨", audioUrl: "assets/audio/cca30c906105.mp3" },
+    { word: "モニター", romaji: "monitaa", meaning: "螢幕", audioUrl: "assets/audio/9c9c980f457a.mp3" },
+    { word: "モットー", romaji: "mottoo", meaning: "座右銘", audioUrl: "assets/audio/441f8e83ea3d.mp3" },
+    { word: "カモ", romaji: "kamo", meaning: "鴨子", audioUrl: "assets/audio/cb99250852b5.mp3" }
   ]},
   { character: "ヤ", romaji: "ya", type: "katakana", category: "seion", audioUrl: "assets/audio/8e621f06c443.mp3", exampleWords: [
     { word: "ヤード", romaji: "yaado", meaning: "碼", audioUrl: "assets/audio/c91decae6a01.mp3" },
-    { word: "レイヤー", romaji: "reiyaa", meaning: "圖層", audioUrl: "assets/audio/5387a4dd3e89.mp3" }
+    { word: "レイヤー", romaji: "reiyaa", meaning: "圖層", audioUrl: "assets/audio/5387a4dd3e89.mp3" },
+    { word: "ヤギ", romaji: "yagi", meaning: "山羊", audioUrl: "assets/audio/31d0789f05c5.mp3" },
+    { word: "ヤシ", romaji: "yashi", meaning: "椰子樹", audioUrl: "assets/audio/9c9c0c4d2eab.mp3" },
+    { word: "パパイヤ", romaji: "papaiya", meaning: "木瓜", audioUrl: "assets/audio/138ce34fc716.mp3" },
+    { word: "ヒマラヤ", romaji: "himaraya", meaning: "喜馬拉雅", audioUrl: "assets/audio/b5095f7f20df.mp3" },
+    { word: "ダイヤ", romaji: "daiya", meaning: "鑽石", audioUrl: "assets/audio/9ca7c27244a9.mp3" },
+    { word: "タイヤ", romaji: "taiya", meaning: "輪胎", audioUrl: "assets/audio/dfcefda8afb1.mp3" },
+    { word: "モヤシ", romaji: "moyashi", meaning: "豆芽菜", audioUrl: "assets/audio/db8bc6113801.mp3" },
+    { word: "ハイヤー", romaji: "haiyaa", meaning: "出租轎車", audioUrl: "assets/audio/0e6d0e1f83cf.mp3" }
   ]},
   { character: "ユ", romaji: "yu", type: "katakana", category: "seion", audioUrl: "assets/audio/ea633878f249.mp3", exampleWords: [
     { word: "ユーモア", romaji: "yuumoa", meaning: "幽默", audioUrl: "assets/audio/4df86edf37f1.mp3" },
-    { word: "ユニフォーム", romaji: "yunifoomu", meaning: "制服", audioUrl: "assets/audio/7552a2637073.mp3" }
+    { word: "ユニフォーム", romaji: "yunifoomu", meaning: "制服", audioUrl: "assets/audio/7552a2637073.mp3" },
+    { word: "ユニーク", romaji: "yuniiku", meaning: "獨特的", audioUrl: "assets/audio/8836b03f7921.mp3" },
+    { word: "ユーザー", romaji: "yuuzaa", meaning: "使用者", audioUrl: "assets/audio/e6073ae328e6.mp3" },
+    { word: "ユートピア", romaji: "yuutopia", meaning: "烏托邦", audioUrl: "assets/audio/fddac7d53868.mp3" },
+    { word: "ユーロ", romaji: "yuuro", meaning: "歐元", audioUrl: "assets/audio/7e8d1688232e.mp3" },
+    { word: "ユニコーン", romaji: "yunikoon", meaning: "獨角獸", audioUrl: "assets/audio/b1f5ae69124d.mp3" },
+    { word: "ユニット", romaji: "yunitto", meaning: "單元", audioUrl: "assets/audio/e49f0eb2e107.mp3" },
+    { word: "ユーカリ", romaji: "yuukari", meaning: "尤加利", audioUrl: "assets/audio/7bb85414f2cb.mp3" },
+    { word: "ユニバーサル", romaji: "yunibaasaru", meaning: "通用的", audioUrl: "assets/audio/8417f7068e02.mp3" }
   ]},
   { character: "ヨ", romaji: "yo", type: "katakana", category: "seion", audioUrl: "assets/audio/da6c6a6baf77.mp3", exampleWords: [
     { word: "ヨガ", romaji: "yoga", meaning: "瑜珈", audioUrl: "assets/audio/cf3538323064.mp3" },
-    { word: "ヨーグルト", romaji: "yooguruto", meaning: "優格", audioUrl: "assets/audio/99c2dc3bd7f1.mp3" }
+    { word: "ヨーグルト", romaji: "yooguruto", meaning: "優格", audioUrl: "assets/audio/99c2dc3bd7f1.mp3" },
+    { word: "ヨット", romaji: "yotto", meaning: "遊艇", audioUrl: "assets/audio/1e4cdf716dac.mp3" },
+    { word: "ヨーロッパ", romaji: "yooroppa", meaning: "歐洲", audioUrl: "assets/audio/e19ae381618a.mp3" },
+    { word: "ヒヨコ", romaji: "hiyoko", meaning: "小雞", audioUrl: "assets/audio/59ac2a6d0497.mp3" },
+    { word: "ヨロイ", romaji: "yoroi", meaning: "盔甲", audioUrl: "assets/audio/5e31b0de7c59.mp3" },
+    { word: "パピヨン", romaji: "papiyon", meaning: "蝴蝶犬", audioUrl: "assets/audio/63fdfa9b46fc.mp3" },
+    { word: "トヨタ", romaji: "toyota", meaning: "豐田汽車", audioUrl: "assets/audio/d4c68a28f86e.mp3" },
+    { word: "ヨビ", romaji: "yobi", meaning: "預備", audioUrl: "assets/audio/ea6db0111318.mp3" },
+    { word: "ヨブ", romaji: "yobu", meaning: "呼喚", audioUrl: "assets/audio/c86c8aa130e7.mp3" }
   ]},
   { character: "ラ", romaji: "ra", type: "katakana", category: "seion", audioUrl: "assets/audio/d5f1ca173fcd.mp3", exampleWords: [
     { word: "ラジオ", romaji: "rajio", meaning: "收音機", audioUrl: "assets/audio/d4729409b440.mp3" },
-    { word: "ライオン", romaji: "raion", meaning: "獅子", audioUrl: "assets/audio/d848a29c44e9.mp3" }
+    { word: "ライオン", romaji: "raion", meaning: "獅子", audioUrl: "assets/audio/d848a29c44e9.mp3" },
+    { word: "ラーメン", romaji: "raamen", meaning: "拉麵", audioUrl: "assets/audio/9dadb366aba9.mp3" },
+    { word: "ラベル", romaji: "raberu", meaning: "標籤", audioUrl: "assets/audio/82126c46a44b.mp3" },
+    { word: "ラッコ", romaji: "rakko", meaning: "海獺", audioUrl: "assets/audio/650933d8fd43.mp3" },
+    { word: "ラクダ", romaji: "rakuda", meaning: "駱駝", audioUrl: "assets/audio/159726dd58cd.mp3" },
+    { word: "ラケット", romaji: "raketto", meaning: "球拍", audioUrl: "assets/audio/421c64a0d365.mp3" },
+    { word: "ラッパ", romaji: "rappa", meaning: "喇叭", audioUrl: "assets/audio/8ab7e44becee.mp3" },
+    { word: "ライト", romaji: "raito", meaning: "燈光", audioUrl: "assets/audio/c67fa3bcb4b8.mp3" },
+    { word: "ラグビー", romaji: "ragubii", meaning: "橄欖球", audioUrl: "assets/audio/dacb01fcbcb7.mp3" }
   ]},
   { character: "リ", romaji: "ri", type: "katakana", category: "seion", audioUrl: "assets/audio/56cb721117e2.mp3", exampleWords: [
     { word: "リボン", romaji: "ribon", meaning: "緞帶", audioUrl: "assets/audio/e988ec9eeaf7.mp3" },
-    { word: "リモコン", romaji: "rimokon", meaning: "遙控器", audioUrl: "assets/audio/fc2497f0408a.mp3" }
+    { word: "リモコン", romaji: "rimokon", meaning: "遙控器", audioUrl: "assets/audio/fc2497f0408a.mp3" },
+    { word: "リス", romaji: "risu", meaning: "松鼠", audioUrl: "assets/audio/1ae0ae9c2cba.mp3" },
+    { word: "リンゴ", romaji: "ringo", meaning: "蘋果", audioUrl: "assets/audio/8d395f108fff.mp3" },
+    { word: "リサイクル", romaji: "risaikuru", meaning: "回收", audioUrl: "assets/audio/7c778716297a.mp3" },
+    { word: "リズム", romaji: "rizumu", meaning: "節奏", audioUrl: "assets/audio/3829134f74d9.mp3" },
+    { word: "リハーサル", romaji: "rihaasaru", meaning: "彩排", audioUrl: "assets/audio/be6760c21b81.mp3" },
+    { word: "リーダー", romaji: "riidaa", meaning: "領導者", audioUrl: "assets/audio/2fa6e1dccb15.mp3" },
+    { word: "リスト", romaji: "risuto", meaning: "清單", audioUrl: "assets/audio/b096d1406175.mp3" },
+    { word: "リビング", romaji: "ribingu", meaning: "客廳", audioUrl: "assets/audio/0a61b80c2017.mp3" }
   ]},
   { character: "ル", romaji: "ru", type: "katakana", category: "seion", audioUrl: "assets/audio/1d672f91e3ff.mp3", exampleWords: [
     { word: "ルール", romaji: "ruuru", meaning: "規則", audioUrl: "assets/audio/fafa32e8be5b.mp3" },
-    { word: "ルビー", romaji: "rubii", meaning: "紅寶石", audioUrl: "assets/audio/b798279d6c29.mp3" }
+    { word: "ルビー", romaji: "rubii", meaning: "紅寶石", audioUrl: "assets/audio/b798279d6c29.mp3" },
+    { word: "ルーム", romaji: "ruumu", meaning: "房間", audioUrl: "assets/audio/e89b5822ed5b.mp3" },
+    { word: "ルート", romaji: "ruuto", meaning: "路線", audioUrl: "assets/audio/ea0043a2d1cd.mp3" },
+    { word: "ルーレット", romaji: "ruuretto", meaning: "輪盤", audioUrl: "assets/audio/43cc5c4d856f.mp3" },
+    { word: "ルーキー", romaji: "ruukii", meaning: "新人", audioUrl: "assets/audio/acdc8cb0df21.mp3" },
+    { word: "ルーツ", romaji: "ruutsu", meaning: "根源", audioUrl: "assets/audio/88c9c2953c5b.mp3" },
+    { word: "ビニール", romaji: "biniiru", meaning: "塑膠", audioUrl: "assets/audio/0a05745afbc1.mp3" },
+    { word: "カプセル", romaji: "kapuseru", meaning: "膠囊", audioUrl: "assets/audio/b0d9f2fa7384.mp3" },
+    { word: "タイトル", romaji: "taitoru", meaning: "標題", audioUrl: "assets/audio/47b4753f220d.mp3" }
   ]},
   { character: "レ", romaji: "re", type: "katakana", category: "seion", audioUrl: "assets/audio/00859a61c08f.mp3", exampleWords: [
     { word: "レモン", romaji: "remon", meaning: "檸檬", audioUrl: "assets/audio/c26fc8c71604.mp3" },
-    { word: "レストラン", romaji: "resutoran", meaning: "餐廳", audioUrl: "assets/audio/a4e764301cf7.mp3" }
+    { word: "レストラン", romaji: "resutoran", meaning: "餐廳", audioUrl: "assets/audio/a4e764301cf7.mp3" },
+    { word: "レシピ", romaji: "reshipi", meaning: "食譜", audioUrl: "assets/audio/1575a2ee5f1d.mp3" },
+    { word: "レジ", romaji: "reji", meaning: "收銀台", audioUrl: "assets/audio/77654f51d590.mp3" },
+    { word: "レンズ", romaji: "renzu", meaning: "鏡片", audioUrl: "assets/audio/e7e7e13f8dc1.mp3" },
+    { word: "レポート", romaji: "repooto", meaning: "報告", audioUrl: "assets/audio/a3406f8e7887.mp3" },
+    { word: "レール", romaji: "reeru", meaning: "軌道", audioUrl: "assets/audio/a54e3ddcde95.mp3" },
+    { word: "レインコート", romaji: "reinkooto", meaning: "雨衣", audioUrl: "assets/audio/1774abcd9e84.mp3" },
+    { word: "レバー", romaji: "rebaa", meaning: "拉桿", audioUrl: "assets/audio/9c02bd8ed1d2.mp3" },
+    { word: "レンタル", romaji: "rentaru", meaning: "租借", audioUrl: "assets/audio/1f78b7e368ce.mp3" }
   ]},
   { character: "ロ", romaji: "ro", type: "katakana", category: "seion", audioUrl: "assets/audio/4c1fe526f363.mp3", exampleWords: [
     { word: "ロボット", romaji: "robotto", meaning: "機器人", audioUrl: "assets/audio/10f3e14d0162.mp3" },
-    { word: "ロープ", romaji: "roopu", meaning: "繩子", audioUrl: "assets/audio/fa5152e3e851.mp3" }
+    { word: "ロープ", romaji: "roopu", meaning: "繩子", audioUrl: "assets/audio/fa5152e3e851.mp3" },
+    { word: "ロビー", romaji: "robii", meaning: "大廳", audioUrl: "assets/audio/479954f1b3fe.mp3" },
+    { word: "ロッカー", romaji: "rokkaa", meaning: "置物櫃", audioUrl: "assets/audio/72f2dfcdd9ed.mp3" },
+    { word: "ロケット", romaji: "roketto", meaning: "火箭", audioUrl: "assets/audio/0580a8a9da12.mp3" },
+    { word: "ロマンス", romaji: "romansu", meaning: "浪漫史", audioUrl: "assets/audio/9bc96a93d6d9.mp3" },
+    { word: "ロゴ", romaji: "rogo", meaning: "標誌", audioUrl: "assets/audio/36d2aa1dba22.mp3" },
+    { word: "ロールパン", romaji: "roorupan", meaning: "卷麵包", audioUrl: "assets/audio/02c300992f96.mp3" },
+    { word: "ロシア", romaji: "roshia", meaning: "俄羅斯", audioUrl: "assets/audio/2b63917c3632.mp3" },
+    { word: "ロック", romaji: "rokku", meaning: "搖滾", audioUrl: "assets/audio/609429c5872d.mp3" }
   ]},
   { character: "ワ", romaji: "wa", type: "katakana", category: "seion", audioUrl: "assets/audio/a2fbf25469bc.mp3", exampleWords: [
     { word: "ワイン", romaji: "wain", meaning: "紅酒", audioUrl: "assets/audio/176987c87c65.mp3" },
-    { word: "ワッフル", romaji: "waffuru", meaning: "鬆餅", audioUrl: "assets/audio/e9b35fe97c4c.mp3" }
+    { word: "ワッフル", romaji: "waffuru", meaning: "鬆餅", audioUrl: "assets/audio/e9b35fe97c4c.mp3" },
+    { word: "ワニ", romaji: "wani", meaning: "鱷魚", audioUrl: "assets/audio/df56af4a89f6.mp3" },
+    { word: "ワックス", romaji: "wakkusu", meaning: "蠟", audioUrl: "assets/audio/05dc6ddeb3f4.mp3" },
+    { word: "ワイヤー", romaji: "waiyaa", meaning: "鋼絲", audioUrl: "assets/audio/f2bdbbdfde8c.mp3" },
+    { word: "ワイシャツ", romaji: "waishatsu", meaning: "襯衫", audioUrl: "assets/audio/6b7abebc15c6.mp3" },
+    { word: "ワクチン", romaji: "wakuchin", meaning: "疫苗", audioUrl: "assets/audio/f716d33323a3.mp3" },
+    { word: "ワイド", romaji: "waido", meaning: "寬的", audioUrl: "assets/audio/8f939591f88c.mp3" },
+    { word: "ワッペン", romaji: "wappen", meaning: "徽章", audioUrl: "assets/audio/3b4cb5ad0495.mp3" },
+    { word: "ワークショップ", romaji: "waakushoppu", meaning: "工作坊", audioUrl: "assets/audio/db5b7a5c40f0.mp3" }
   ]},
   { character: "ヲ", romaji: "wo", type: "katakana", category: "seion", audioUrl: "assets/audio/b40c5f345cb9.mp3", exampleWords: [
-    { word: "カネヲオクレ", romaji: "kane wo okure", meaning: "寄錢來(電報用語)", audioUrl: "assets/audio/eb07605c0d26.mp3" }
+    { word: "カネヲオクレ", romaji: "kane wo okure", meaning: "寄錢來(電報用語)", audioUrl: "assets/audio/eb07605c0d26.mp3" },
+    { word: "ヲタク", romaji: "wotaku", meaning: "宅男宅女", audioUrl: "assets/audio/5f9c1e9f24fc.mp3" }
   ]},
   { character: "ン", romaji: "n", type: "katakana", category: "seion", audioUrl: "assets/audio/6ad7ee833add.mp3", exampleWords: [
     { word: "パン", romaji: "pan", meaning: "麵包", audioUrl: "assets/audio/7fc267f6fbea.mp3" },
-    { word: "スプーン", romaji: "supuun", meaning: "湯匙", audioUrl: "assets/audio/7b890f2a0d04.mp3" }
+    { word: "スプーン", romaji: "supuun", meaning: "湯匙", audioUrl: "assets/audio/7b890f2a0d04.mp3" },
+    { word: "レストラン", romaji: "resutoran", meaning: "餐廳", audioUrl: "assets/audio/a4e764301cf7.mp3" },
+    { word: "ライオン", romaji: "raion", meaning: "獅子", audioUrl: "assets/audio/d848a29c44e9.mp3" },
+    { word: "ボタン", romaji: "botan", meaning: "鈕扣", audioUrl: "assets/audio/ad905be0f23e.mp3" },
+    { word: "ズボン", romaji: "zubon", meaning: "褲子", audioUrl: "assets/audio/b80459523ee3.mp3" },
+    { word: "ペン", romaji: "pen", meaning: "筆", audioUrl: "assets/audio/93943573d27f.mp3" },
+    { word: "ミカン", romaji: "mikan", meaning: "橘子", audioUrl: "assets/audio/23309fee4a8e.mp3" },
+    { word: "キリン", romaji: "kirin", meaning: "長頸鹿", audioUrl: "assets/audio/d89deddf240a.mp3" },
+    { word: "パンダ", romaji: "panda", meaning: "貓熊", audioUrl: "assets/audio/672d84379947.mp3" }
   ]},
 
   // ===== dakuon (20) =====
   { character: "ガ", romaji: "ga", type: "katakana", category: "dakuon", audioUrl: "assets/audio/2cf8934dec55.mp3", exampleWords: [
     { word: "ガム", romaji: "gamu", meaning: "口香糖", audioUrl: "assets/audio/5f41a5ae2354.mp3" },
-    { word: "ガラス", romaji: "garasu", meaning: "玻璃", audioUrl: "assets/audio/d3ca8a8168a8.mp3" }
+    { word: "ガラス", romaji: "garasu", meaning: "玻璃", audioUrl: "assets/audio/d3ca8a8168a8.mp3" },
+    { word: "ガーデン", romaji: "gaaden", meaning: "花園", audioUrl: "assets/audio/ccea995cecdb.mp3" },
+    { word: "ガイド", romaji: "gaido", meaning: "導遊", audioUrl: "assets/audio/c25ce8ea37a0.mp3" },
+    { word: "ガソリン", romaji: "gasorin", meaning: "汽油", audioUrl: "assets/audio/179165b1b1bd.mp3" },
+    { word: "ガレージ", romaji: "gareeji", meaning: "車庫", audioUrl: "assets/audio/841a44704c67.mp3" },
+    { word: "ガチョウ", romaji: "gachou", meaning: "鵝", audioUrl: "assets/audio/8b9b5fcb2cb5.mp3" },
+    { word: "ガウン", romaji: "gaun", meaning: "睡袍", audioUrl: "assets/audio/04328e50fa3e.mp3" },
+    { word: "ガーゼ", romaji: "gaaze", meaning: "紗布", audioUrl: "assets/audio/cf29459c284d.mp3" },
+    { word: "ギガ", romaji: "giga", meaning: "十億位元組", audioUrl: "assets/audio/e08663aa3ad3.mp3" }
   ]},
   { character: "ギ", romaji: "gi", type: "katakana", category: "dakuon", audioUrl: "assets/audio/5bbbbf8a5aff.mp3", exampleWords: [
     { word: "ギター", romaji: "gitaa", meaning: "吉他", audioUrl: "assets/audio/b072d58a68ef.mp3" },
-    { word: "ギフト", romaji: "gifuto", meaning: "禮物", audioUrl: "assets/audio/de771d359f02.mp3" }
+    { word: "ギフト", romaji: "gifuto", meaning: "禮物", audioUrl: "assets/audio/de771d359f02.mp3" },
+    { word: "ギリシャ", romaji: "girisha", meaning: "希臘", audioUrl: "assets/audio/85e1cefb868f.mp3" },
+    { word: "ギザギザ", romaji: "gizagiza", meaning: "鋸齒狀", audioUrl: "assets/audio/f62519394d94.mp3" },
+    { word: "ギネス", romaji: "ginesu", meaning: "金氏紀錄", audioUrl: "assets/audio/dbb4291e03b1.mp3" },
+    { word: "カギ", romaji: "kagi", meaning: "鑰匙", audioUrl: "assets/audio/c628e83e2af5.mp3" },
+    { word: "ウサギ", romaji: "usagi", meaning: "兔子", audioUrl: "assets/audio/14416cb88211.mp3" },
+    { word: "ヤギ", romaji: "yagi", meaning: "山羊", audioUrl: "assets/audio/31d0789f05c5.mp3" }
   ]},
   { character: "グ", romaji: "gu", type: "katakana", category: "dakuon", audioUrl: "assets/audio/65429ee5e7b4.mp3", exampleWords: [
     { word: "グラス", romaji: "gurasu", meaning: "玻璃杯", audioUrl: "assets/audio/62aeb8d24c9f.mp3" },
-    { word: "グループ", romaji: "guruupu", meaning: "團體", audioUrl: "assets/audio/7769eea4413b.mp3" }
+    { word: "グループ", romaji: "guruupu", meaning: "團體", audioUrl: "assets/audio/7769eea4413b.mp3" },
+    { word: "グミ", romaji: "gumi", meaning: "軟糖", audioUrl: "assets/audio/7cb133c20577.mp3" },
+    { word: "グラフ", romaji: "gurafu", meaning: "圖表", audioUrl: "assets/audio/8f32fcf6a8e6.mp3" },
+    { word: "グローブ", romaji: "guroobu", meaning: "手套", audioUrl: "assets/audio/8a42b8bb57ca.mp3" },
+    { word: "グラム", romaji: "guramu", meaning: "公克", audioUrl: "assets/audio/a142ce9e96ee.mp3" },
+    { word: "グラウンド", romaji: "guraundo", meaning: "運動場", audioUrl: "assets/audio/c0946def9c19.mp3" },
+    { word: "グレー", romaji: "guree", meaning: "灰色", audioUrl: "assets/audio/5378733ecf96.mp3" },
+    { word: "グッズ", romaji: "guzzu", meaning: "周邊商品", audioUrl: "assets/audio/1dacfa28b6d7.mp3" },
+    { word: "グラタン", romaji: "guratan", meaning: "焗烤", audioUrl: "assets/audio/34b5f5419324.mp3" }
   ]},
   { character: "ゲ", romaji: "ge", type: "katakana", category: "dakuon", audioUrl: "assets/audio/df715d6e0967.mp3", exampleWords: [
     { word: "ゲーム", romaji: "geemu", meaning: "遊戲", audioUrl: "assets/audio/3081d7739206.mp3" },
-    { word: "ゲスト", romaji: "gesuto", meaning: "嘉賓", audioUrl: "assets/audio/896be4bc37e1.mp3" }
+    { word: "ゲスト", romaji: "gesuto", meaning: "嘉賓", audioUrl: "assets/audio/896be4bc37e1.mp3" },
+    { word: "ゲート", romaji: "geeto", meaning: "大門", audioUrl: "assets/audio/1986b16629e0.mp3" },
+    { word: "ゲレンデ", romaji: "gerende", meaning: "滑雪場", audioUrl: "assets/audio/0610cd3f9675.mp3" },
+    { word: "ゲージ", romaji: "geeji", meaning: "量表", audioUrl: "assets/audio/eaf59e5c3bbe.mp3" },
+    { word: "ゲラゲラ", romaji: "geragera", meaning: "哈哈大笑", audioUrl: "assets/audio/640729aad667.mp3" },
+    { word: "トゲ", romaji: "toge", meaning: "刺", audioUrl: "assets/audio/35dd0cc33cb2.mp3" },
+    { word: "ゲノム", romaji: "genomu", meaning: "基因組", audioUrl: "assets/audio/412cdbd0810f.mp3" },
+    { word: "ゲイジュツ", romaji: "geijutsu", meaning: "藝術", audioUrl: "assets/audio/1433fbb85dd1.mp3" },
+    { word: "ゲカ", romaji: "geka", meaning: "外科", audioUrl: "assets/audio/0e90e83b2c85.mp3" }
   ]},
   { character: "ゴ", romaji: "go", type: "katakana", category: "dakuon", audioUrl: "assets/audio/f684fe6c107a.mp3", exampleWords: [
     { word: "ゴム", romaji: "gomu", meaning: "橡膠", audioUrl: "assets/audio/47f053df1c9e.mp3" },
-    { word: "ゴール", romaji: "gooru", meaning: "終點", audioUrl: "assets/audio/3a8eb465eaab.mp3" }
+    { word: "ゴール", romaji: "gooru", meaning: "終點", audioUrl: "assets/audio/3a8eb465eaab.mp3" },
+    { word: "ゴリラ", romaji: "gorira", meaning: "大猩猩", audioUrl: "assets/audio/b534f7ec31b8.mp3" },
+    { word: "ゴマ", romaji: "goma", meaning: "芝麻", audioUrl: "assets/audio/54da3fa8b9c7.mp3" },
+    { word: "ゴミ", romaji: "gomi", meaning: "垃圾", audioUrl: "assets/audio/2b1c1684034a.mp3" },
+    { word: "ゴルフ", romaji: "gorufu", meaning: "高爾夫", audioUrl: "assets/audio/56fd6f27e8b6.mp3" },
+    { word: "ゴキブリ", romaji: "gokiburi", meaning: "蟑螂", audioUrl: "assets/audio/2dbb8edb7514.mp3" },
+    { word: "ゴンドラ", romaji: "gondora", meaning: "貢多拉船", audioUrl: "assets/audio/f4bffdb4c5f7.mp3" },
+    { word: "ゴージャス", romaji: "gooshasu", meaning: "豪華的", audioUrl: "assets/audio/d27c899929f1.mp3" },
+    { word: "マンゴー", romaji: "mangoo", meaning: "芒果", audioUrl: "assets/audio/92c847fe3dc3.mp3" }
   ]},
   { character: "ザ", romaji: "za", type: "katakana", category: "dakuon", audioUrl: "assets/audio/bdf380ec22e5.mp3", exampleWords: [
     { word: "ザリガニ", romaji: "zarigani", meaning: "螯蝦", audioUrl: "assets/audio/f9da1ea21e03.mp3" },
-    { word: "ピザ", romaji: "piza", meaning: "披薩", audioUrl: "assets/audio/f1281d45e2c3.mp3" }
+    { word: "ピザ", romaji: "piza", meaning: "披薩", audioUrl: "assets/audio/f1281d45e2c3.mp3" },
+    { word: "ザクロ", romaji: "zakuro", meaning: "石榴", audioUrl: "assets/audio/05dcc7e1790c.mp3" },
+    { word: "ザル", romaji: "zaru", meaning: "濾網", audioUrl: "assets/audio/a208ffac7f4e.mp3" },
+    { word: "ザブトン", romaji: "zabuton", meaning: "坐墊", audioUrl: "assets/audio/eee1d58a52a8.mp3" },
+    { word: "ザーサイ", romaji: "zaasai", meaning: "榨菜", audioUrl: "assets/audio/566aa3fe2c1d.mp3" },
+    { word: "ミモザ", romaji: "mimoza", meaning: "含羞草", audioUrl: "assets/audio/ffda13d5adb6.mp3" },
+    { word: "ザセキ", romaji: "zaseki", meaning: "座位", audioUrl: "assets/audio/99c889d794b5.mp3" }
   ]},
   { character: "ジ", romaji: "ji", type: "katakana", category: "dakuon", audioUrl: "assets/audio/fcd474ce77e4.mp3", exampleWords: [
     { word: "ジーンズ", romaji: "jiinzu", meaning: "牛仔褲", audioUrl: "assets/audio/6e3a0c9aedb9.mp3" },
-    { word: "レジ", romaji: "reji", meaning: "收銀台", audioUrl: "assets/audio/77654f51d590.mp3" }
+    { word: "レジ", romaji: "reji", meaning: "收銀台", audioUrl: "assets/audio/77654f51d590.mp3" },
+    { word: "ジム", romaji: "jimu", meaning: "健身房", audioUrl: "assets/audio/4099fd9114e8.mp3" },
+    { word: "ページ", romaji: "peeji", meaning: "頁面", audioUrl: "assets/audio/b4f80c74188e.mp3" },
+    { word: "イメージ", romaji: "imeeji", meaning: "印象", audioUrl: "assets/audio/0ece1be953d7.mp3" },
+    { word: "マッサージ", romaji: "massaaji", meaning: "按摩", audioUrl: "assets/audio/b62b6f9bda9f.mp3" },
+    { word: "ジーパン", romaji: "jiipan", meaning: "牛仔褲", audioUrl: "assets/audio/df934774b2d3.mp3" },
+    { word: "ジグザグ", romaji: "jiguzagu", meaning: "之字形", audioUrl: "assets/audio/b1207164bddf.mp3" },
+    { word: "マジック", romaji: "majikku", meaning: "魔術", audioUrl: "assets/audio/2ead0becf6e8.mp3" },
+    { word: "レンジ", romaji: "renji", meaning: "爐子", audioUrl: "assets/audio/8aec2d833e8a.mp3" }
   ]},
   { character: "ズ", romaji: "zu", type: "katakana", category: "dakuon", audioUrl: "assets/audio/3c1a103b5b4f.mp3", exampleWords: [
     { word: "ズボン", romaji: "zubon", meaning: "褲子", audioUrl: "assets/audio/b80459523ee3.mp3" },
-    { word: "サイズ", romaji: "saizu", meaning: "尺寸", audioUrl: "assets/audio/cd3361122279.mp3" }
+    { word: "サイズ", romaji: "saizu", meaning: "尺寸", audioUrl: "assets/audio/cd3361122279.mp3" },
+    { word: "ミミズ", romaji: "mimizu", meaning: "蚯蚓", audioUrl: "assets/audio/51d98874dcc6.mp3" },
+    { word: "グッズ", romaji: "guzzu", meaning: "周邊商品", audioUrl: "assets/audio/1dacfa28b6d7.mp3" },
+    { word: "パズル", romaji: "pazuru", meaning: "拼圖", audioUrl: "assets/audio/a7542ba4c955.mp3" },
+    { word: "クイズ", romaji: "kuizu", meaning: "猜謎", audioUrl: "assets/audio/93a7dd5590c1.mp3" },
+    { word: "チーズ", romaji: "chiizu", meaning: "起司", audioUrl: "assets/audio/32c454c2e582.mp3" },
+    { word: "ズーム", romaji: "zuumu", meaning: "縮放", audioUrl: "assets/audio/c13f3133af4b.mp3" },
+    { word: "グズグズ", romaji: "guzuguzu", meaning: "磨磨蹭蹭", audioUrl: "assets/audio/3f1f84a0c166.mp3" },
+    { word: "ヒューズ", romaji: "hyuuzu", meaning: "保險絲", audioUrl: "assets/audio/61bb2a27a266.mp3" }
   ]},
   { character: "ゼ", romaji: "ze", type: "katakana", category: "dakuon", audioUrl: "assets/audio/56c35c37128e.mp3", exampleWords: [
     { word: "ゼロ", romaji: "zero", meaning: "零", audioUrl: "assets/audio/d3a4ab7b3e1d.mp3" },
-    { word: "ゼリー", romaji: "zerii", meaning: "果凍", audioUrl: "assets/audio/5ecc5c4ab2d7.mp3" }
+    { word: "ゼリー", romaji: "zerii", meaning: "果凍", audioUrl: "assets/audio/5ecc5c4ab2d7.mp3" },
+    { word: "ゼミ", romaji: "zemi", meaning: "研討班", audioUrl: "assets/audio/868a4c3868e1.mp3" },
+    { word: "ゼンマイ", romaji: "zenmai", meaning: "發條", audioUrl: "assets/audio/b0a92e25f88b.mp3" },
+    { word: "ゼスチャー", romaji: "zesuchaa", meaning: "手勢", audioUrl: "assets/audio/87a802e1b95b.mp3" },
+    { word: "マゼンタ", romaji: "mazenta", meaning: "洋紅色", audioUrl: "assets/audio/c0fca2c58591.mp3" },
+    { word: "ゼンゼン", romaji: "zenzen", meaning: "完全不", audioUrl: "assets/audio/ca2c9cbe719e.mp3" },
+    { word: "ゼイキン", romaji: "zeikin", meaning: "稅金", audioUrl: "assets/audio/26a77fac6bc2.mp3" }
   ]},
   { character: "ゾ", romaji: "zo", type: "katakana", category: "dakuon", audioUrl: "assets/audio/7797100cc0f2.mp3", exampleWords: [
     { word: "ゾンビ", romaji: "zonbi", meaning: "殭屍", audioUrl: "assets/audio/4f84b87d9679.mp3" },
-    { word: "リゾート", romaji: "rizooto", meaning: "渡假村", audioUrl: "assets/audio/cdbcfdb99b7b.mp3" }
+    { word: "リゾート", romaji: "rizooto", meaning: "渡假村", audioUrl: "assets/audio/cdbcfdb99b7b.mp3" },
+    { word: "ゾウ", romaji: "zou", meaning: "大象", audioUrl: "assets/audio/494c18c4d9af.mp3" },
+    { word: "ゾーン", romaji: "zoon", meaning: "區域", audioUrl: "assets/audio/d5e3c8de7392.mp3" },
+    { word: "ゾロゾロ", romaji: "zorozoro", meaning: "一個接一個", audioUrl: "assets/audio/3ce19da6961a.mp3" },
+    { word: "ゴルゴンゾーラ", romaji: "gorugonzoora", meaning: "戈根索拉起司", audioUrl: "assets/audio/f7af848475e9.mp3" },
+    { word: "メゾン", romaji: "mezon", meaning: "公寓大樓", audioUrl: "assets/audio/094246f1951b.mp3" }
   ]},
   { character: "ダ", romaji: "da", type: "katakana", category: "dakuon", audioUrl: "assets/audio/919e596fb58d.mp3", exampleWords: [
     { word: "ダンス", romaji: "dansu", meaning: "跳舞", audioUrl: "assets/audio/795d25e718e1.mp3" },
-    { word: "ダイエット", romaji: "daietto", meaning: "減肥", audioUrl: "assets/audio/5f8e507f935f.mp3" }
+    { word: "ダイエット", romaji: "daietto", meaning: "減肥", audioUrl: "assets/audio/5f8e507f935f.mp3" },
+    { word: "ダース", romaji: "daasu", meaning: "一打", audioUrl: "assets/audio/43efd041147a.mp3" },
+    { word: "ダウン", romaji: "daun", meaning: "羽絨外套", audioUrl: "assets/audio/9799a80d9a60.mp3" },
+    { word: "ダイヤモンド", romaji: "daiyamondo", meaning: "鑽石", audioUrl: "assets/audio/87dd0faf32bd.mp3" },
+    { word: "ダム", romaji: "damu", meaning: "水壩", audioUrl: "assets/audio/7271fdbbc397.mp3" },
+    { word: "ダーツ", romaji: "daatsu", meaning: "飛鏢", audioUrl: "assets/audio/8f50dc7b0157.mp3" },
+    { word: "ダイヤ", romaji: "daiya", meaning: "鑽石", audioUrl: "assets/audio/9ca7c27244a9.mp3" },
+    { word: "パンダ", romaji: "panda", meaning: "貓熊", audioUrl: "assets/audio/672d84379947.mp3" },
+    { word: "ソーダ", romaji: "sooda", meaning: "蘇打", audioUrl: "assets/audio/d87eb9c22dc0.mp3" }
   ]},
   { character: "ヂ", romaji: "ji", type: "katakana", category: "dakuon", audioUrl: "assets/audio/71ece90ea76a.mp3", exampleWords: [
     { word: "ハナヂ", romaji: "hanaji", meaning: "鼻血", audioUrl: "assets/audio/b44a973b4572.mp3" },
-    { word: "チヂム", romaji: "chijimu", meaning: "縮小", audioUrl: "assets/audio/61785673a64e.mp3" }
+    { word: "チヂム", romaji: "chijimu", meaning: "縮小", audioUrl: "assets/audio/61785673a64e.mp3" },
+    { word: "チヂミ", romaji: "chijimi", meaning: "韓式煎餅", audioUrl: "assets/audio/ccf014bc8b42.mp3" },
+    { word: "チヂレル", romaji: "chijireru", meaning: "捲曲", audioUrl: "assets/audio/e51ea682d229.mp3" },
+    { word: "チヂメル", romaji: "chijimeru", meaning: "使縮小", audioUrl: "assets/audio/88b3e2c6495b.mp3" }
   ]},
   { character: "ヅ", romaji: "zu", type: "katakana", category: "dakuon", audioUrl: "assets/audio/b39cf6bd854a.mp3", exampleWords: [
     { word: "ツヅク", romaji: "tsuzuku", meaning: "繼續", audioUrl: "assets/audio/fba1fe20b804.mp3" },
-    { word: "ミカヅキ", romaji: "mikazuki", meaning: "新月", audioUrl: "assets/audio/64675425c514.mp3" }
+    { word: "ミカヅキ", romaji: "mikazuki", meaning: "新月", audioUrl: "assets/audio/64675425c514.mp3" },
+    { word: "キヅク", romaji: "kizuku", meaning: "注意到", audioUrl: "assets/audio/ef02ce155a49.mp3" },
+    { word: "テツヅキ", romaji: "tetsuzuki", meaning: "手續", audioUrl: "assets/audio/2a5cfdf59e27.mp3" },
+    { word: "コヅカイ", romaji: "kozukai", meaning: "零用錢", audioUrl: "assets/audio/2ecc88bf563c.mp3" },
+    { word: "コヅツミ", romaji: "kozutsumi", meaning: "小包裹", audioUrl: "assets/audio/a889db653559.mp3" }
   ]},
   { character: "デ", romaji: "de", type: "katakana", category: "dakuon", audioUrl: "assets/audio/5dc5d5b8abb3.mp3", exampleWords: [
     { word: "デパート", romaji: "depaato", meaning: "百貨公司", audioUrl: "assets/audio/ba46c84a5750.mp3" },
-    { word: "デザート", romaji: "dezaato", meaning: "甜點", audioUrl: "assets/audio/1eaaa08bb375.mp3" }
+    { word: "デザート", romaji: "dezaato", meaning: "甜點", audioUrl: "assets/audio/1eaaa08bb375.mp3" },
+    { word: "デザイン", romaji: "dezain", meaning: "設計", audioUrl: "assets/audio/02f17fee864f.mp3" },
+    { word: "デート", romaji: "deeto", meaning: "約會", audioUrl: "assets/audio/71911cd8dbd2.mp3" },
+    { word: "デビュー", romaji: "debyuu", meaning: "出道", audioUrl: "assets/audio/a708ccd767b1.mp3" },
+    { word: "データ", romaji: "deeta", meaning: "資料", audioUrl: "assets/audio/d4d63da93d12.mp3" },
+    { word: "デジタル", romaji: "dejitaru", meaning: "數位的", audioUrl: "assets/audio/b46daed44749.mp3" },
+    { word: "デモ", romaji: "demo", meaning: "示威", audioUrl: "assets/audio/d864b647e238.mp3" },
+    { word: "デコレーション", romaji: "dekoreeshon", meaning: "裝飾", audioUrl: "assets/audio/7465a6161d8e.mp3" },
+    { word: "デッキ", romaji: "dekki", meaning: "甲板", audioUrl: "assets/audio/fc21effe4d1d.mp3" }
   ]},
   { character: "ド", romaji: "do", type: "katakana", category: "dakuon", audioUrl: "assets/audio/a9a84e4c1845.mp3", exampleWords: [
     { word: "ドア", romaji: "doa", meaning: "門", audioUrl: "assets/audio/50b943d01fa9.mp3" },
-    { word: "ドラマ", romaji: "dorama", meaning: "戲劇", audioUrl: "assets/audio/77bf3dd73ea1.mp3" }
+    { word: "ドラマ", romaji: "dorama", meaning: "戲劇", audioUrl: "assets/audio/77bf3dd73ea1.mp3" },
+    { word: "ドイツ", romaji: "doitsu", meaning: "德國", audioUrl: "assets/audio/b64b40a7ec7a.mp3" },
+    { word: "ドーナツ", romaji: "doonatsu", meaning: "甜甜圈", audioUrl: "assets/audio/972da7016151.mp3" },
+    { word: "ドライブ", romaji: "doraibu", meaning: "兜風", audioUrl: "assets/audio/3aa6571a5e9f.mp3" },
+    { word: "ドレス", romaji: "doresu", meaning: "禮服", audioUrl: "assets/audio/aee79e066391.mp3" },
+    { word: "ドラゴン", romaji: "doragon", meaning: "龍", audioUrl: "assets/audio/ba8c67df93ed.mp3" },
+    { word: "ドラム", romaji: "doramu", meaning: "鼓", audioUrl: "assets/audio/753f76e87b07.mp3" },
+    { word: "ドット", romaji: "dotto", meaning: "點", audioUrl: "assets/audio/261ef8909131.mp3" },
+    { word: "ドリンク", romaji: "dorinku", meaning: "飲料", audioUrl: "assets/audio/c5dc3aa7b1c0.mp3" }
   ]},
   { character: "バ", romaji: "ba", type: "katakana", category: "dakuon", audioUrl: "assets/audio/2768d02f9098.mp3", exampleWords: [
     { word: "バス", romaji: "basu", meaning: "巴士", audioUrl: "assets/audio/4018296bb921.mp3" },
-    { word: "バナナ", romaji: "banana", meaning: "香蕉", audioUrl: "assets/audio/5a57ba84695f.mp3" }
+    { word: "バナナ", romaji: "banana", meaning: "香蕉", audioUrl: "assets/audio/5a57ba84695f.mp3" },
+    { word: "バイク", romaji: "baiku", meaning: "摩托車", audioUrl: "assets/audio/62754c6b059d.mp3" },
+    { word: "バター", romaji: "bataa", meaning: "奶油", audioUrl: "assets/audio/07507f45f253.mp3" },
+    { word: "バケツ", romaji: "baketsu", meaning: "水桶", audioUrl: "assets/audio/adc6fb75f3bd.mp3" },
+    { word: "バラ", romaji: "bara", meaning: "玫瑰", audioUrl: "assets/audio/49a64713c7b0.mp3" },
+    { word: "バイオリン", romaji: "baiorin", meaning: "小提琴", audioUrl: "assets/audio/792d04da4d62.mp3" },
+    { word: "バレエ", romaji: "baree", meaning: "芭蕾", audioUrl: "assets/audio/6532a9a92b0e.mp3" },
+    { word: "バーゲン", romaji: "baagen", meaning: "特賣", audioUrl: "assets/audio/72c26a444d39.mp3" },
+    { word: "バランス", romaji: "baransu", meaning: "平衡", audioUrl: "assets/audio/b53db1eab7ce.mp3" }
   ]},
   { character: "ビ", romaji: "bi", type: "katakana", category: "dakuon", audioUrl: "assets/audio/d5725b2f8d16.mp3", exampleWords: [
     { word: "ビル", romaji: "biru", meaning: "大樓", audioUrl: "assets/audio/203b1c40f154.mp3" },
-    { word: "ビール", romaji: "biiru", meaning: "啤酒", audioUrl: "assets/audio/4c341ae8e8e9.mp3" }
+    { word: "ビール", romaji: "biiru", meaning: "啤酒", audioUrl: "assets/audio/4c341ae8e8e9.mp3" },
+    { word: "ビタミン", romaji: "bitamin", meaning: "維他命", audioUrl: "assets/audio/51f39fb4ab8d.mp3" },
+    { word: "ビデオ", romaji: "bideo", meaning: "影片", audioUrl: "assets/audio/6f08bb70da36.mp3" },
+    { word: "ビジネス", romaji: "bijinesu", meaning: "商業", audioUrl: "assets/audio/5b070f57a617.mp3" },
+    { word: "ビスケット", romaji: "bisuketto", meaning: "餅乾", audioUrl: "assets/audio/1d6a9d9c3641.mp3" },
+    { word: "ビーチ", romaji: "biichi", meaning: "海灘", audioUrl: "assets/audio/d89be375c5ae.mp3" },
+    { word: "ビニール", romaji: "biniiru", meaning: "塑膠", audioUrl: "assets/audio/0a05745afbc1.mp3" },
+    { word: "ビザ", romaji: "biza", meaning: "簽證", audioUrl: "assets/audio/507f75ddc776.mp3" },
+    { word: "ビキニ", romaji: "bikini", meaning: "比基尼", audioUrl: "assets/audio/5e0721bebbe4.mp3" }
   ]},
   { character: "ブ", romaji: "bu", type: "katakana", category: "dakuon", audioUrl: "assets/audio/c11cd8dd4563.mp3", exampleWords: [
     { word: "ブラシ", romaji: "burashi", meaning: "刷子", audioUrl: "assets/audio/8fd3f301d46f.mp3" },
-    { word: "ブドウ", romaji: "budou", meaning: "葡萄", audioUrl: "assets/audio/29abc84de515.mp3" }
+    { word: "ブドウ", romaji: "budou", meaning: "葡萄", audioUrl: "assets/audio/29abc84de515.mp3" },
+    { word: "ブランコ", romaji: "buranko", meaning: "鞦韆", audioUrl: "assets/audio/815e9f09f099.mp3" },
+    { word: "ブーツ", romaji: "buutsu", meaning: "靴子", audioUrl: "assets/audio/6935b7384042.mp3" },
+    { word: "ブログ", romaji: "burogu", meaning: "部落格", audioUrl: "assets/audio/48716572b3f6.mp3" },
+    { word: "ブランド", romaji: "burando", meaning: "品牌", audioUrl: "assets/audio/6330bdc01583.mp3" },
+    { word: "ブザー", romaji: "buzaa", meaning: "蜂鳴器", audioUrl: "assets/audio/63d9790a4455.mp3" },
+    { word: "ブレスレット", romaji: "buresuretto", meaning: "手鍊", audioUrl: "assets/audio/974821c49102.mp3" },
+    { word: "ブーム", romaji: "buumu", meaning: "熱潮", audioUrl: "assets/audio/b401b3192e63.mp3" },
+    { word: "ブラウス", romaji: "burausu", meaning: "女用襯衫", audioUrl: "assets/audio/e273e3404eb0.mp3" }
   ]},
   { character: "ベ", romaji: "be", type: "katakana", category: "dakuon", audioUrl: "assets/audio/e24283733b4a.mp3", exampleWords: [
     { word: "ベッド", romaji: "beddo", meaning: "床", audioUrl: "assets/audio/de92f995f049.mp3" },
-    { word: "ベル", romaji: "beru", meaning: "鈴鐺", audioUrl: "assets/audio/dac1de0186c6.mp3" }
+    { word: "ベル", romaji: "beru", meaning: "鈴鐺", audioUrl: "assets/audio/dac1de0186c6.mp3" },
+    { word: "ベランダ", romaji: "beranda", meaning: "陽台", audioUrl: "assets/audio/c397f77d68ad.mp3" },
+    { word: "ベスト", romaji: "besuto", meaning: "最佳", audioUrl: "assets/audio/00d516cd674a.mp3" },
+    { word: "ベビー", romaji: "bebii", meaning: "嬰兒", audioUrl: "assets/audio/c2079d1f7ad4.mp3" },
+    { word: "ベルト", romaji: "beruto", meaning: "皮帶", audioUrl: "assets/audio/d37358405adf.mp3" },
+    { word: "ベース", romaji: "beesu", meaning: "基礎", audioUrl: "assets/audio/871d5ba3d946.mp3" },
+    { word: "ベンチ", romaji: "benchi", meaning: "長椅", audioUrl: "assets/audio/3fa80568d3e4.mp3" },
+    { word: "ベーコン", romaji: "beekon", meaning: "培根", audioUrl: "assets/audio/cde22f73311c.mp3" },
+    { word: "ベテラン", romaji: "beteran", meaning: "老手", audioUrl: "assets/audio/50e748499e01.mp3" }
   ]},
   { character: "ボ", romaji: "bo", type: "katakana", category: "dakuon", audioUrl: "assets/audio/c6be80a62e61.mp3", exampleWords: [
     { word: "ボール", romaji: "booru", meaning: "球", audioUrl: "assets/audio/04e9ee8d4ac8.mp3" },
-    { word: "ボタン", romaji: "botan", meaning: "鈕扣", audioUrl: "assets/audio/ad905be0f23e.mp3" }
+    { word: "ボタン", romaji: "botan", meaning: "鈕扣", audioUrl: "assets/audio/ad905be0f23e.mp3" },
+    { word: "ボート", romaji: "booto", meaning: "小船", audioUrl: "assets/audio/96eec28f0168.mp3" },
+    { word: "ボーナス", romaji: "boonasu", meaning: "獎金", audioUrl: "assets/audio/ce3b148e1937.mp3" },
+    { word: "ボックス", romaji: "bokkusu", meaning: "箱子", audioUrl: "assets/audio/6e41e1488337.mp3" },
+    { word: "ボリューム", romaji: "boryuumu", meaning: "音量", audioUrl: "assets/audio/809c3577fc06.mp3" },
+    { word: "ボイコット", romaji: "boikotto", meaning: "抵制", audioUrl: "assets/audio/318d7524133a.mp3" },
+    { word: "ボディー", romaji: "bodii", meaning: "身體", audioUrl: "assets/audio/29faa6a08569.mp3" },
+    { word: "ボトル", romaji: "botoru", meaning: "瓶子", audioUrl: "assets/audio/004d65bd1785.mp3" },
+    { word: "ボランティア", romaji: "borantia", meaning: "志工", audioUrl: "assets/audio/fc3eeb14fada.mp3" }
   ]},
 
   // ===== handakuon (5) =====
   { character: "パ", romaji: "pa", type: "katakana", category: "handakuon", audioUrl: "assets/audio/d4c65564c4ad.mp3", exampleWords: [
     { word: "パン", romaji: "pan", meaning: "麵包", audioUrl: "assets/audio/7fc267f6fbea.mp3" },
-    { word: "パンダ", romaji: "panda", meaning: "貓熊", audioUrl: "assets/audio/672d84379947.mp3" }
+    { word: "パンダ", romaji: "panda", meaning: "貓熊", audioUrl: "assets/audio/672d84379947.mp3" },
+    { word: "パイ", romaji: "pai", meaning: "派", audioUrl: "assets/audio/3d41c7aa7c96.mp3" },
+    { word: "パスタ", romaji: "pasuta", meaning: "義大利麵", audioUrl: "assets/audio/220d17802909.mp3" },
+    { word: "パジャマ", romaji: "pajama", meaning: "睡衣", audioUrl: "assets/audio/64c5c255b87a.mp3" },
+    { word: "パズル", romaji: "pazuru", meaning: "拼圖", audioUrl: "assets/audio/a7542ba4c955.mp3" },
+    { word: "パーティー", romaji: "paatii", meaning: "派對", audioUrl: "assets/audio/8d91280aeecd.mp3" },
+    { word: "パトカー", romaji: "patokaa", meaning: "警車", audioUrl: "assets/audio/0f7b91d7bd14.mp3" },
+    { word: "パセリ", romaji: "paseri", meaning: "荷蘭芹", audioUrl: "assets/audio/9f7305594a9e.mp3" },
+    { word: "パイナップル", romaji: "painappuru", meaning: "鳳梨", audioUrl: "assets/audio/03697fab6946.mp3" }
   ]},
   { character: "ピ", romaji: "pi", type: "katakana", category: "handakuon", audioUrl: "assets/audio/2083aa096d7e.mp3", exampleWords: [
     { word: "ピアノ", romaji: "piano", meaning: "鋼琴", audioUrl: "assets/audio/64c024120119.mp3" },
-    { word: "ピンク", romaji: "pinku", meaning: "粉紅色", audioUrl: "assets/audio/caaf2acdb25e.mp3" }
+    { word: "ピンク", romaji: "pinku", meaning: "粉紅色", audioUrl: "assets/audio/caaf2acdb25e.mp3" },
+    { word: "ピザ", romaji: "piza", meaning: "披薩", audioUrl: "assets/audio/f1281d45e2c3.mp3" },
+    { word: "ピクニック", romaji: "pikunikku", meaning: "野餐", audioUrl: "assets/audio/0f4e399ac4df.mp3" },
+    { word: "ピーマン", romaji: "piiman", meaning: "青椒", audioUrl: "assets/audio/f46951f3d42d.mp3" },
+    { word: "ピエロ", romaji: "piero", meaning: "小丑", audioUrl: "assets/audio/8bf2b4a7ae8b.mp3" },
+    { word: "ピラミッド", romaji: "piramiddo", meaning: "金字塔", audioUrl: "assets/audio/fbbeab378e66.mp3" },
+    { word: "ピクルス", romaji: "pikurusu", meaning: "醃黃瓜", audioUrl: "assets/audio/61c1f48700f0.mp3" },
+    { word: "ピンセット", romaji: "pinsetto", meaning: "鑷子", audioUrl: "assets/audio/6a12c7ea9bd8.mp3" },
+    { word: "ピーナッツ", romaji: "piinattsu", meaning: "花生", audioUrl: "assets/audio/7dcb22aeec03.mp3" }
   ]},
   { character: "プ", romaji: "pu", type: "katakana", category: "handakuon", audioUrl: "assets/audio/a3b8f9e1263b.mp3", exampleWords: [
     { word: "プール", romaji: "puuru", meaning: "游泳池", audioUrl: "assets/audio/8075af292874.mp3" },
-    { word: "プレゼント", romaji: "purezento", meaning: "禮物", audioUrl: "assets/audio/5a5f08df9472.mp3" }
+    { word: "プレゼント", romaji: "purezento", meaning: "禮物", audioUrl: "assets/audio/5a5f08df9472.mp3" },
+    { word: "プリン", romaji: "purin", meaning: "布丁", audioUrl: "assets/audio/3b8cc004a15d.mp3" },
+    { word: "プログラム", romaji: "puroguramu", meaning: "節目", audioUrl: "assets/audio/7d0d433e795f.mp3" },
+    { word: "プラス", romaji: "purasu", meaning: "加", audioUrl: "assets/audio/7751d5a1a705.mp3" },
+    { word: "プライバシー", romaji: "puraibashii", meaning: "隱私", audioUrl: "assets/audio/69ddd5a74ebc.mp3" },
+    { word: "プラスチック", romaji: "purasuchikku", meaning: "塑膠", audioUrl: "assets/audio/5db697508b31.mp3" },
+    { word: "プリンター", romaji: "purintaa", meaning: "印表機", audioUrl: "assets/audio/7f571e4f22f2.mp3" },
+    { word: "プロ", romaji: "puro", meaning: "專業", audioUrl: "assets/audio/af693cf16867.mp3" },
+    { word: "プロポーズ", romaji: "puropoozu", meaning: "求婚", audioUrl: "assets/audio/0f74b8e91d3e.mp3" }
   ]},
   { character: "ペ", romaji: "pe", type: "katakana", category: "handakuon", audioUrl: "assets/audio/8a8021085114.mp3", exampleWords: [
     { word: "ペン", romaji: "pen", meaning: "筆", audioUrl: "assets/audio/93943573d27f.mp3" },
-    { word: "ページ", romaji: "peeji", meaning: "頁面", audioUrl: "assets/audio/b4f80c74188e.mp3" }
+    { word: "ページ", romaji: "peeji", meaning: "頁面", audioUrl: "assets/audio/b4f80c74188e.mp3" },
+    { word: "ペット", romaji: "petto", meaning: "寵物", audioUrl: "assets/audio/36454dc98108.mp3" },
+    { word: "ペンギン", romaji: "pengin", meaning: "企鵝", audioUrl: "assets/audio/d53f6c6b5e63.mp3" },
+    { word: "ペンキ", romaji: "penki", meaning: "油漆", audioUrl: "assets/audio/f965715d5265.mp3" },
+    { word: "ペダル", romaji: "pedaru", meaning: "踏板", audioUrl: "assets/audio/869a7b076f81.mp3" },
+    { word: "ペア", romaji: "pea", meaning: "一對", audioUrl: "assets/audio/161e0299786a.mp3" },
+    { word: "ペンダント", romaji: "pendanto", meaning: "項墜", audioUrl: "assets/audio/6e5059bf01ae.mp3" },
+    { word: "ペーパー", romaji: "peepaa", meaning: "紙", audioUrl: "assets/audio/90b8c31b1655.mp3" },
+    { word: "ペリカン", romaji: "perikan", meaning: "鵜鶘", audioUrl: "assets/audio/ae8b55f2d943.mp3" }
   ]},
   { character: "ポ", romaji: "po", type: "katakana", category: "handakuon", audioUrl: "assets/audio/23239011ca96.mp3", exampleWords: [
     { word: "ポケット", romaji: "poketto", meaning: "口袋", audioUrl: "assets/audio/eeac642c9f10.mp3" },
-    { word: "ポスト", romaji: "posuto", meaning: "郵筒", audioUrl: "assets/audio/9eb7a5c4903d.mp3" }
+    { word: "ポスト", romaji: "posuto", meaning: "郵筒", audioUrl: "assets/audio/9eb7a5c4903d.mp3" },
+    { word: "ポテト", romaji: "poteto", meaning: "馬鈴薯", audioUrl: "assets/audio/dde8d24cb74d.mp3" },
+    { word: "ポイント", romaji: "pointo", meaning: "重點", audioUrl: "assets/audio/81299e6a6858.mp3" },
+    { word: "ポニー", romaji: "ponii", meaning: "小馬", audioUrl: "assets/audio/1ebe0faf8a41.mp3" },
+    { word: "ポスター", romaji: "posutaa", meaning: "海報", audioUrl: "assets/audio/234263b42ae4.mp3" },
+    { word: "ポリシー", romaji: "porishii", meaning: "方針", audioUrl: "assets/audio/8f778e5ab0fa.mp3" },
+    { word: "ポップコーン", romaji: "poppukoon", meaning: "爆米花", audioUrl: "assets/audio/21c0e2231cad.mp3" },
+    { word: "ポロシャツ", romaji: "poroshatsu", meaning: "polo衫", audioUrl: "assets/audio/b923e29ca411.mp3" },
+    { word: "ポタージュ", romaji: "potaaju", meaning: "濃湯", audioUrl: "assets/audio/bde05b25e029.mp3" }
   ]},
 
   // ===== youon (33) =====
   { character: "キャ", romaji: "kya", type: "katakana", category: "youon", audioUrl: "assets/audio/b051252d619f.mp3", exampleWords: [
     { word: "キャンプ", romaji: "kyanpu", meaning: "露營", audioUrl: "assets/audio/9d73266cbc88.mp3" },
-    { word: "キャベツ", romaji: "kyabetsu", meaning: "高麗菜", audioUrl: "assets/audio/0639aa3cee03.mp3" }
+    { word: "キャベツ", romaji: "kyabetsu", meaning: "高麗菜", audioUrl: "assets/audio/0639aa3cee03.mp3" },
+    { word: "キャンディー", romaji: "kyandii", meaning: "糖果", audioUrl: "assets/audio/ed265c56568c.mp3" },
+    { word: "キャンセル", romaji: "kyanseru", meaning: "取消", audioUrl: "assets/audio/269b0f92e460.mp3" },
+    { word: "キャプテン", romaji: "kyaputen", meaning: "隊長", audioUrl: "assets/audio/68604987b3e5.mp3" },
+    { word: "キャラクター", romaji: "kyarakutaa", meaning: "角色", audioUrl: "assets/audio/614189b3887e.mp3" },
+    { word: "キャッシュ", romaji: "kyasshu", meaning: "現金", audioUrl: "assets/audio/52fea85a7ae6.mp3" },
+    { word: "キャビン", romaji: "kyabin", meaning: "機艙", audioUrl: "assets/audio/0537312a4797.mp3" },
+    { word: "キャリア", romaji: "kyaria", meaning: "職涯", audioUrl: "assets/audio/c21c17c0c51d.mp3" },
+    { word: "キャンパス", romaji: "kyanpasu", meaning: "校園", audioUrl: "assets/audio/b023c08bf046.mp3" }
   ]},
   { character: "キュ", romaji: "kyu", type: "katakana", category: "youon", audioUrl: "assets/audio/767fe200f3be.mp3", exampleWords: [
     { word: "キュウリ", romaji: "kyuuri", meaning: "小黃瓜", audioUrl: "assets/audio/fe3a058d8ba5.mp3" },
-    { word: "キューブ", romaji: "kyuubu", meaning: "立方體", audioUrl: "assets/audio/993b0201ad45.mp3" }
+    { word: "キューブ", romaji: "kyuubu", meaning: "立方體", audioUrl: "assets/audio/993b0201ad45.mp3" },
+    { word: "キュート", romaji: "kyuuto", meaning: "可愛的", audioUrl: "assets/audio/855669375b3d.mp3" },
+    { word: "キュリー", romaji: "kyurii", meaning: "居禮", audioUrl: "assets/audio/fdd92c594849.mp3" },
+    { word: "マニキュア", romaji: "manikyua", meaning: "指甲油", audioUrl: "assets/audio/c9e6a50c928f.mp3" },
+    { word: "リキュール", romaji: "rikyuuru", meaning: "利口酒", audioUrl: "assets/audio/204fc3d6162f.mp3" },
+    { word: "バキューム", romaji: "bakyuumu", meaning: "真空", audioUrl: "assets/audio/1f1df97d9c5d.mp3" },
+    { word: "キューピッド", romaji: "kyuupiddo", meaning: "邱比特", audioUrl: "assets/audio/8fb1e6109c2a.mp3" }
   ]},
   { character: "キョ", romaji: "kyo", type: "katakana", category: "youon", audioUrl: "assets/audio/97de23410f24.mp3", exampleWords: [
     { word: "トウキョウ", romaji: "toukyou", meaning: "東京", audioUrl: "assets/audio/fe7fcd8ea524.mp3" },
-    { word: "キョロキョロ", romaji: "kyorokyoro", meaning: "東張西望", audioUrl: "assets/audio/18b78716d276.mp3" }
+    { word: "キョロキョロ", romaji: "kyorokyoro", meaning: "東張西望", audioUrl: "assets/audio/18b78716d276.mp3" },
+    { word: "キョウリュウ", romaji: "kyouryuu", meaning: "恐龍", audioUrl: "assets/audio/4c349ec55ac7.mp3" },
+    { word: "キョウダイ", romaji: "kyoudai", meaning: "兄弟", audioUrl: "assets/audio/71abaa58b260.mp3" },
+    { word: "キョウ", romaji: "kyou", meaning: "今天", audioUrl: "assets/audio/b2294d17e979.mp3" },
+    { word: "キョウシツ", romaji: "kyoushitsu", meaning: "教室", audioUrl: "assets/audio/b08f315db71d.mp3" },
+    { word: "キョリ", romaji: "kyori", meaning: "距離", audioUrl: "assets/audio/3b569bf1668e.mp3" },
+    { word: "キョカ", romaji: "kyoka", meaning: "許可", audioUrl: "assets/audio/7533014e2409.mp3" }
   ]},
   { character: "シャ", romaji: "sha", type: "katakana", category: "youon", audioUrl: "assets/audio/b754a5ae0dcc.mp3", exampleWords: [
     { word: "シャツ", romaji: "shatsu", meaning: "襯衫", audioUrl: "assets/audio/b0b79149886d.mp3" },
-    { word: "シャワー", romaji: "shawaa", meaning: "淋浴", audioUrl: "assets/audio/73c3d99c8ce8.mp3" }
+    { word: "シャワー", romaji: "shawaa", meaning: "淋浴", audioUrl: "assets/audio/73c3d99c8ce8.mp3" },
+    { word: "シャンプー", romaji: "shanpuu", meaning: "洗髮精", audioUrl: "assets/audio/527731b7a531.mp3" },
+    { word: "シャベル", romaji: "shaberu", meaning: "鏟子", audioUrl: "assets/audio/22b2cf6116dd.mp3" },
+    { word: "シャッター", romaji: "shattaa", meaning: "快門", audioUrl: "assets/audio/42cca94e4ea9.mp3" },
+    { word: "シャンパン", romaji: "shanpan", meaning: "香檳", audioUrl: "assets/audio/df4a83fc662e.mp3" },
+    { word: "シャム", romaji: "shamu", meaning: "暹羅貓", audioUrl: "assets/audio/6d4ec3950157.mp3" },
+    { word: "シャーベット", romaji: "shaabetto", meaning: "雪酪", audioUrl: "assets/audio/b43d0976bf13.mp3" },
+    { word: "シャトル", romaji: "shatoru", meaning: "接駁車", audioUrl: "assets/audio/00482e3f78d2.mp3" },
+    { word: "シャンデリア", romaji: "shanderia", meaning: "吊燈", audioUrl: "assets/audio/6f62cd97bdb8.mp3" }
   ]},
   { character: "シュ", romaji: "shu", type: "katakana", category: "youon", audioUrl: "assets/audio/1583ea07ca02.mp3", exampleWords: [
     { word: "シュークリーム", romaji: "shuukuriimu", meaning: "泡芙", audioUrl: "assets/audio/d3976d1ecd10.mp3" },
-    { word: "シュート", romaji: "shuuto", meaning: "射門", audioUrl: "assets/audio/1b3dff5955f7.mp3" }
+    { word: "シュート", romaji: "shuuto", meaning: "射門", audioUrl: "assets/audio/1b3dff5955f7.mp3" },
+    { word: "シュガー", romaji: "shugaa", meaning: "糖", audioUrl: "assets/audio/a736979fe036.mp3" },
+    { word: "シュノーケル", romaji: "shunookeru", meaning: "浮潛管", audioUrl: "assets/audio/2d115ef80e4e.mp3" },
+    { word: "シュワシュワ", romaji: "shuwashuwa", meaning: "氣泡貌", audioUrl: "assets/audio/a4ae4081891d.mp3" },
+    { word: "カシュー", romaji: "kashuu", meaning: "腰果", audioUrl: "assets/audio/62de55c021b7.mp3" },
+    { word: "プッシュ", romaji: "pusshu", meaning: "推", audioUrl: "assets/audio/df2ebc181cf9.mp3" },
+    { word: "シュジン", romaji: "shujin", meaning: "丈夫", audioUrl: "assets/audio/d1ae9a2a72f2.mp3" }
   ]},
   { character: "ショ", romaji: "sho", type: "katakana", category: "youon", audioUrl: "assets/audio/0adbf3139511.mp3", exampleWords: [
     { word: "ショック", romaji: "shokku", meaning: "衝擊", audioUrl: "assets/audio/0dd5e6f4f047.mp3" },
-    { word: "ショッピング", romaji: "shoppingu", meaning: "購物", audioUrl: "assets/audio/97940c41904c.mp3" }
+    { word: "ショッピング", romaji: "shoppingu", meaning: "購物", audioUrl: "assets/audio/97940c41904c.mp3" },
+    { word: "ショー", romaji: "shoo", meaning: "表演秀", audioUrl: "assets/audio/86567ad7887d.mp3" },
+    { word: "ショート", romaji: "shooto", meaning: "短的", audioUrl: "assets/audio/58dd9da25c77.mp3" },
+    { word: "ショップ", romaji: "shoppu", meaning: "商店", audioUrl: "assets/audio/73b87d6b76c9.mp3" },
+    { word: "ショウガ", romaji: "shouga", meaning: "薑", audioUrl: "assets/audio/d55980a15acc.mp3" },
+    { word: "ショルダー", romaji: "shorudaa", meaning: "肩背", audioUrl: "assets/audio/8fba23cc090e.mp3" },
+    { word: "ショコラ", romaji: "shokora", meaning: "巧克力", audioUrl: "assets/audio/827fa407e677.mp3" },
+    { word: "ショーツ", romaji: "shootsu", meaning: "短褲", audioUrl: "assets/audio/64ab92ed0d39.mp3" },
+    { word: "ショーケース", romaji: "shookeesu", meaning: "展示櫃", audioUrl: "assets/audio/e8df525df139.mp3" }
   ]},
   { character: "チャ", romaji: "cha", type: "katakana", category: "youon", audioUrl: "assets/audio/8e1841b64e0f.mp3", exampleWords: [
     { word: "チャンス", romaji: "chansu", meaning: "機會", audioUrl: "assets/audio/fd395d8bb214.mp3" },
-    { word: "チャイム", romaji: "chaimu", meaning: "門鈴", audioUrl: "assets/audio/879973b62912.mp3" }
+    { word: "チャイム", romaji: "chaimu", meaning: "門鈴", audioUrl: "assets/audio/879973b62912.mp3" },
+    { word: "チャレンジ", romaji: "charenji", meaning: "挑戰", audioUrl: "assets/audio/6722041428da.mp3" },
+    { word: "チャンピオン", romaji: "chanpion", meaning: "冠軍", audioUrl: "assets/audio/102a6fad456c.mp3" },
+    { word: "チャンネル", romaji: "channeru", meaning: "頻道", audioUrl: "assets/audio/fcdd051bf770.mp3" },
+    { word: "チャーハン", romaji: "chaahan", meaning: "炒飯", audioUrl: "assets/audio/e8306f6cf41a.mp3" },
+    { word: "チャット", romaji: "chatto", meaning: "聊天", audioUrl: "assets/audio/ab9f7ee6f8b0.mp3" },
+    { word: "チャージ", romaji: "chaaji", meaning: "充電", audioUrl: "assets/audio/c34cafa8c9a5.mp3" },
+    { word: "チャーム", romaji: "chaamu", meaning: "魅力", audioUrl: "assets/audio/3284432c69b4.mp3" },
+    { word: "チャイナ", romaji: "chaina", meaning: "中國風", audioUrl: "assets/audio/7c45b88da2ec.mp3" }
   ]},
   { character: "チュ", romaji: "chu", type: "katakana", category: "youon", audioUrl: "assets/audio/7069a936e85c.mp3", exampleWords: [
     { word: "チューリップ", romaji: "chuurippu", meaning: "鬱金香", audioUrl: "assets/audio/2d28a6e267e9.mp3" },
-    { word: "チューブ", romaji: "chuubu", meaning: "軟管", audioUrl: "assets/audio/adeab69015f1.mp3" }
+    { word: "チューブ", romaji: "chuubu", meaning: "軟管", audioUrl: "assets/audio/adeab69015f1.mp3" },
+    { word: "チュニック", romaji: "chunikku", meaning: "束腰外衣", audioUrl: "assets/audio/1d9fd06a187d.mp3" },
+    { word: "チューナー", romaji: "chuunaa", meaning: "調諧器", audioUrl: "assets/audio/2ac5bad1b5ac.mp3" },
+    { word: "チュートリアル", romaji: "chuutoriaru", meaning: "教學", audioUrl: "assets/audio/fb3a3ef67179.mp3" },
+    { word: "チュール", romaji: "chuuru", meaning: "薄紗", audioUrl: "assets/audio/061ac62d5224.mp3" },
+    { word: "チュウ", romaji: "chuu", meaning: "親吻", audioUrl: "assets/audio/48d8ba4dc391.mp3" },
+    { word: "チュウモン", romaji: "chuumon", meaning: "訂購", audioUrl: "assets/audio/838fcfb95ee1.mp3" }
   ]},
   { character: "チョ", romaji: "cho", type: "katakana", category: "youon", audioUrl: "assets/audio/012bdc51d4c2.mp3", exampleWords: [
     { word: "チョコレート", romaji: "chokoreeto", meaning: "巧克力", audioUrl: "assets/audio/b9945947e5c6.mp3" },
-    { word: "チョーク", romaji: "chooku", meaning: "粉筆", audioUrl: "assets/audio/711af7664561.mp3" }
+    { word: "チョーク", romaji: "chooku", meaning: "粉筆", audioUrl: "assets/audio/711af7664561.mp3" },
+    { word: "チョッキ", romaji: "chokki", meaning: "背心", audioUrl: "assets/audio/aadeafe99ef7.mp3" },
+    { word: "チョウチョ", romaji: "chouchou", meaning: "蝴蝶", audioUrl: "assets/audio/bece77d12d2b.mp3" },
+    { word: "チョコ", romaji: "choko", meaning: "巧克力", audioUrl: "assets/audio/69a825a28cb9.mp3" },
+    { word: "チョキ", romaji: "choki", meaning: "剪刀手勢", audioUrl: "assets/audio/bab88f741abb.mp3" },
+    { word: "チョキン", romaji: "chokin", meaning: "存款", audioUrl: "assets/audio/0c9f1b32bdac.mp3" },
+    { word: "チョウ", romaji: "chou", meaning: "蝴蝶", audioUrl: "assets/audio/e0c837c4bcdf.mp3" }
   ]},
   { character: "ニャ", romaji: "nya", type: "katakana", category: "youon", audioUrl: "assets/audio/1dc73d614c19.mp3", exampleWords: [
     { word: "ニャー", romaji: "nyaa", meaning: "喵(貓叫聲)", audioUrl: "assets/audio/47d9e36d59dd.mp3" },
-    { word: "ニャンコ", romaji: "nyanko", meaning: "貓咪", audioUrl: "assets/audio/fb07062f7025.mp3" }
+    { word: "ニャンコ", romaji: "nyanko", meaning: "貓咪", audioUrl: "assets/audio/fb07062f7025.mp3" },
+    { word: "ニャンニャン", romaji: "nyannyan", meaning: "喵喵", audioUrl: "assets/audio/90461b17cd7c.mp3" }
   ]},
   { character: "ニュ", romaji: "nyu", type: "katakana", category: "youon", audioUrl: "assets/audio/d3b3fc36dfa4.mp3", exampleWords: [
     { word: "ニュース", romaji: "nyuusu", meaning: "新聞", audioUrl: "assets/audio/68cd1ffec81d.mp3" },
-    { word: "ニュアンス", romaji: "nyuansu", meaning: "語感", audioUrl: "assets/audio/6255e5ff9e94.mp3" }
+    { word: "ニュアンス", romaji: "nyuansu", meaning: "語感", audioUrl: "assets/audio/6255e5ff9e94.mp3" },
+    { word: "ニュートン", romaji: "nyuuton", meaning: "牛頓", audioUrl: "assets/audio/6f7b28eb0fae.mp3" },
+    { word: "メニュー", romaji: "menyuu", meaning: "菜單", audioUrl: "assets/audio/8f99b5f7c588.mp3" },
+    { word: "ニューヨーク", romaji: "nyuuyooku", meaning: "紐約", audioUrl: "assets/audio/ae4521e86845.mp3" },
+    { word: "ニューロン", romaji: "nyuuron", meaning: "神經元", audioUrl: "assets/audio/054461bd90e8.mp3" },
+    { word: "アンニュイ", romaji: "annyui", meaning: "慵懶感", audioUrl: "assets/audio/aef111b6cbf5.mp3" },
+    { word: "ニュウリョク", romaji: "nyuuryoku", meaning: "輸入", audioUrl: "assets/audio/fab2698ce9c4.mp3" }
   ]},
   { character: "ニョ", romaji: "nyo", type: "katakana", category: "youon", audioUrl: "assets/audio/7cd8a1e2e9f2.mp3", exampleWords: [
     { word: "ニョロニョロ", romaji: "nyoronyoro", meaning: "蠕動貌", audioUrl: "assets/audio/3d2acefd733f.mp3" },
-    { word: "コンニャク", romaji: "konnyaku", meaning: "蒟蒻", audioUrl: "assets/audio/48ac92ab7573.mp3" }
+    { word: "コンニャク", romaji: "konnyaku", meaning: "蒟蒻", audioUrl: "assets/audio/48ac92ab7573.mp3" },
+    { word: "ニョキニョキ", romaji: "nyokinyoki", meaning: "冒出貌", audioUrl: "assets/audio/58d1481318f6.mp3" },
+    { word: "ニョウボウ", romaji: "nyoubou", meaning: "妻子", audioUrl: "assets/audio/2ed9ffd0d0c7.mp3" }
   ]},
   { character: "ヒャ", romaji: "hya", type: "katakana", category: "youon", audioUrl: "assets/audio/248349b7522f.mp3", exampleWords: [
     { word: "ヒャー", romaji: "hyaa", meaning: "哇(驚呼聲)", audioUrl: "assets/audio/29838c1e1d19.mp3" },
-    { word: "ヒャクエン", romaji: "hyakuen", meaning: "一百日圓", audioUrl: "assets/audio/e5b03cf54006.mp3" }
+    { word: "ヒャクエン", romaji: "hyakuen", meaning: "一百日圓", audioUrl: "assets/audio/e5b03cf54006.mp3" },
+    { word: "ヒャッホー", romaji: "hyahhoo", meaning: "歡呼聲", audioUrl: "assets/audio/a42eebd1c4e7.mp3" },
+    { word: "ヒャク", romaji: "hyaku", meaning: "一百", audioUrl: "assets/audio/900f3aebcc4b.mp3" }
   ]},
   { character: "ヒュ", romaji: "hyu", type: "katakana", category: "youon", audioUrl: "assets/audio/deb524a5b5f8.mp3", exampleWords: [
     { word: "ヒューズ", romaji: "hyuuzu", meaning: "保險絲", audioUrl: "assets/audio/61bb2a27a266.mp3" },
-    { word: "ヒューマン", romaji: "hyuuman", meaning: "人性的", audioUrl: "assets/audio/c551da623501.mp3" }
+    { word: "ヒューマン", romaji: "hyuuman", meaning: "人性的", audioUrl: "assets/audio/c551da623501.mp3" },
+    { word: "ヒューマニズム", romaji: "hyuumanizumu", meaning: "人道主義", audioUrl: "assets/audio/e00b1f13e0e9.mp3" },
+    { word: "ヒュッテ", romaji: "hyutte", meaning: "山中小屋", audioUrl: "assets/audio/10945cbeaa08.mp3" },
+    { word: "ヒュンダイ", romaji: "hyundai", meaning: "現代汽車", audioUrl: "assets/audio/91da3a3f3dbb.mp3" }
   ]},
   { character: "ヒョ", romaji: "hyo", type: "katakana", category: "youon", audioUrl: "assets/audio/c7eb35e4d18b.mp3", exampleWords: [
     { word: "ヒョウ", romaji: "hyou", meaning: "豹", audioUrl: "assets/audio/82be86bff6b3.mp3" },
-    { word: "ヒョウタン", romaji: "hyoutan", meaning: "葫蘆", audioUrl: "assets/audio/c5bf3395e543.mp3" }
+    { word: "ヒョウタン", romaji: "hyoutan", meaning: "葫蘆", audioUrl: "assets/audio/c5bf3395e543.mp3" },
+    { word: "ヒョッコリ", romaji: "hyokkori", meaning: "突然出現", audioUrl: "assets/audio/52b17d6a240c.mp3" },
+    { word: "ヒョウカ", romaji: "hyouka", meaning: "評價", audioUrl: "assets/audio/cb7ea2d7fd8a.mp3" },
+    { word: "ヒョウゲン", romaji: "hyougen", meaning: "表現", audioUrl: "assets/audio/eafc8d1049ae.mp3" }
   ]},
   { character: "ミャ", romaji: "mya", type: "katakana", category: "youon", audioUrl: "assets/audio/9fe6e9cb4973.mp3", exampleWords: [
-    { word: "ミャンマー", romaji: "myanmaa", meaning: "緬甸", audioUrl: "assets/audio/037902aabbdb.mp3" }
+    { word: "ミャンマー", romaji: "myanmaa", meaning: "緬甸", audioUrl: "assets/audio/037902aabbdb.mp3" },
+    { word: "ミャオ", romaji: "myao", meaning: "喵", audioUrl: "assets/audio/288eeec76e6f.mp3" },
+    { word: "ミャク", romaji: "myaku", meaning: "脈搏", audioUrl: "assets/audio/b1d32519dd47.mp3" }
   ]},
   { character: "ミュ", romaji: "myu", type: "katakana", category: "youon", audioUrl: "assets/audio/79997b44c04f.mp3", exampleWords: [
     { word: "ミュージック", romaji: "myuujikku", meaning: "音樂", audioUrl: "assets/audio/f81d5286b96d.mp3" },
-    { word: "ミュージアム", romaji: "myuujiamu", meaning: "博物館", audioUrl: "assets/audio/9831ab8a77b4.mp3" }
+    { word: "ミュージアム", romaji: "myuujiamu", meaning: "博物館", audioUrl: "assets/audio/9831ab8a77b4.mp3" },
+    { word: "ミュール", romaji: "myuuru", meaning: "穆勒鞋", audioUrl: "assets/audio/78a1054e6c0c.mp3" },
+    { word: "ミュージシャン", romaji: "myuujishan", meaning: "音樂家", audioUrl: "assets/audio/5235c15347e2.mp3" },
+    { word: "コミュニケーション", romaji: "komyunikeeshon", meaning: "溝通", audioUrl: "assets/audio/ed3a14b28341.mp3" },
+    { word: "コミュニティ", romaji: "komyunithii", meaning: "社群", audioUrl: "assets/audio/53b17bf60b04.mp3" }
   ]},
   { character: "ミョ", romaji: "myo", type: "katakana", category: "youon", audioUrl: "assets/audio/8c8c6e6803f6.mp3", exampleWords: [
-    { word: "ミョウガ", romaji: "myouga", meaning: "茗荷", audioUrl: "assets/audio/a4374aacabac.mp3" }
+    { word: "ミョウガ", romaji: "myouga", meaning: "茗荷", audioUrl: "assets/audio/a4374aacabac.mp3" },
+    { word: "ミョウバン", romaji: "myouban", meaning: "明礬", audioUrl: "assets/audio/fc4fc74f61b0.mp3" },
+    { word: "ミョウジ", romaji: "myouji", meaning: "姓氏", audioUrl: "assets/audio/20084482b826.mp3" },
+    { word: "ミョウ", romaji: "myou", meaning: "奇妙", audioUrl: "assets/audio/6173bee19072.mp3" }
   ]},
   { character: "リャ", romaji: "rya", type: "katakana", category: "youon", audioUrl: "assets/audio/35e4b64905cc.mp3", exampleWords: [
-    { word: "リャマ", romaji: "ryama", meaning: "駱馬", audioUrl: "assets/audio/4d6cba4239b4.mp3" }
+    { word: "リャマ", romaji: "ryama", meaning: "駱馬", audioUrl: "assets/audio/4d6cba4239b4.mp3" },
+    { word: "ショウリャク", romaji: "shouryaku", meaning: "省略", audioUrl: "assets/audio/a63fd9edbf66.mp3" },
+    { word: "リャクゴ", romaji: "ryakugo", meaning: "略語", audioUrl: "assets/audio/b2473e0b9361.mp3" }
   ]},
   { character: "リュ", romaji: "ryu", type: "katakana", category: "youon", audioUrl: "assets/audio/32cba6c979fc.mp3", exampleWords: [
     { word: "リュック", romaji: "ryukku", meaning: "背包", audioUrl: "assets/audio/f94826a07a14.mp3" },
-    { word: "リュックサック", romaji: "ryukkusakku", meaning: "背包", audioUrl: "assets/audio/730fbcb222a0.mp3" }
+    { word: "リュックサック", romaji: "ryukkusakku", meaning: "背包", audioUrl: "assets/audio/730fbcb222a0.mp3" },
+    { word: "リュウガン", romaji: "ryuugan", meaning: "龍眼", audioUrl: "assets/audio/3455102d5970.mp3" },
+    { word: "リュウガク", romaji: "ryuugaku", meaning: "留學", audioUrl: "assets/audio/610fdc35fabc.mp3" },
+    { word: "リュウコウ", romaji: "ryuukou", meaning: "流行", audioUrl: "assets/audio/3332318d53ce.mp3" },
+    { word: "リュウ", romaji: "ryuu", meaning: "龍", audioUrl: "assets/audio/babe4227c6bd.mp3" },
+    { word: "リュウツウ", romaji: "ryuutsuu", meaning: "流通", audioUrl: "assets/audio/ded1d9fb0cf5.mp3" },
+    { word: "コウリュウ", romaji: "kouryuu", meaning: "交流", audioUrl: "assets/audio/b2ebd064cf11.mp3" }
   ]},
   { character: "リョ", romaji: "ryo", type: "katakana", category: "youon", audioUrl: "assets/audio/4ec97d4fbf84.mp3", exampleWords: [
     { word: "リョウリ", romaji: "ryouri", meaning: "料理", audioUrl: "assets/audio/9ae71eda5701.mp3" },
-    { word: "リョカン", romaji: "ryokan", meaning: "旅館", audioUrl: "assets/audio/8943fa9d621c.mp3" }
+    { word: "リョカン", romaji: "ryokan", meaning: "旅館", audioUrl: "assets/audio/8943fa9d621c.mp3" },
+    { word: "リョコウ", romaji: "ryokou", meaning: "旅行", audioUrl: "assets/audio/b89935f10b9b.mp3" },
+    { word: "リョウカイ", romaji: "ryoukai", meaning: "了解", audioUrl: "assets/audio/143dbca65cc5.mp3" },
+    { word: "リョウシ", romaji: "ryoushi", meaning: "漁夫", audioUrl: "assets/audio/b90bb84d1602.mp3" },
+    { word: "リョウホウ", romaji: "ryouhou", meaning: "雙方", audioUrl: "assets/audio/88f7c27bcb16.mp3" },
+    { word: "リョウキン", romaji: "ryoukin", meaning: "費用", audioUrl: "assets/audio/1e1969fc4619.mp3" },
+    { word: "リョウシン", romaji: "ryoushin", meaning: "父母", audioUrl: "assets/audio/027f682308f2.mp3" }
   ]},
   { character: "ギャ", romaji: "gya", type: "katakana", category: "youon", audioUrl: "assets/audio/200e0575fb28.mp3", exampleWords: [
     { word: "ギャグ", romaji: "gyagu", meaning: "搞笑段子", audioUrl: "assets/audio/3bfe2266430c.mp3" },
-    { word: "ギャラリー", romaji: "gyararii", meaning: "畫廊", audioUrl: "assets/audio/07f29f7c2211.mp3" }
+    { word: "ギャラリー", romaji: "gyararii", meaning: "畫廊", audioUrl: "assets/audio/07f29f7c2211.mp3" },
+    { word: "ギャル", romaji: "gyaru", meaning: "辣妹", audioUrl: "assets/audio/dc4380d53d28.mp3" },
+    { word: "ギャンブル", romaji: "gyanburu", meaning: "賭博", audioUrl: "assets/audio/34cc2a6d50b6.mp3" },
+    { word: "ギャップ", romaji: "gyappu", meaning: "差距", audioUrl: "assets/audio/ba17ebf88632.mp3" },
+    { word: "ギャロップ", romaji: "gyaroppu", meaning: "疾馳", audioUrl: "assets/audio/94cd0189df59.mp3" },
+    { word: "ギャザー", romaji: "gyazaa", meaning: "抽褶", audioUrl: "assets/audio/207285b1e6e1.mp3" },
+    { word: "ギャク", romaji: "gyaku", meaning: "相反", audioUrl: "assets/audio/90dc934a0436.mp3" }
   ]},
   { character: "ギュ", romaji: "gyu", type: "katakana", category: "youon", audioUrl: "assets/audio/4af7d2dbff30.mp3", exampleWords: [
     { word: "ギュッと", romaji: "gyutto", meaning: "緊緊地", audioUrl: "assets/audio/07803ee905b6.mp3" },
-    { word: "ギュウギュウ", romaji: "gyuugyuu", meaning: "擁擠貌", audioUrl: "assets/audio/f3b4e7ed6bf9.mp3" }
+    { word: "ギュウギュウ", romaji: "gyuugyuu", meaning: "擁擠貌", audioUrl: "assets/audio/f3b4e7ed6bf9.mp3" },
+    { word: "ギュウニュウ", romaji: "gyuunyuu", meaning: "牛奶", audioUrl: "assets/audio/55c89dcb04f5.mp3" },
+    { word: "レギュラー", romaji: "regyuraa", meaning: "常規的", audioUrl: "assets/audio/20193c2de53a.mp3" },
+    { word: "ギュルギュル", romaji: "gyuruguru", meaning: "咕嚕咕嚕", audioUrl: "assets/audio/a41c4ccc8ac4.mp3" },
+    { word: "ギュウニク", romaji: "gyuuniku", meaning: "牛肉", audioUrl: "assets/audio/2122ed271cc3.mp3" }
   ]},
   { character: "ギョ", romaji: "gyo", type: "katakana", category: "youon", audioUrl: "assets/audio/d1b4351db075.mp3", exampleWords: [
     { word: "ギョウザ", romaji: "gyouza", meaning: "餃子", audioUrl: "assets/audio/0d61900ed2f4.mp3" },
-    { word: "ギョロギョロ", romaji: "gyorogyoro", meaning: "骨碌骨碌轉", audioUrl: "assets/audio/cd155fe09d56.mp3" }
+    { word: "ギョロギョロ", romaji: "gyorogyoro", meaning: "骨碌骨碌轉", audioUrl: "assets/audio/cd155fe09d56.mp3" },
+    { word: "ギョッと", romaji: "gyotto", meaning: "嚇一跳", audioUrl: "assets/audio/e853d74e1785.mp3" },
+    { word: "ギョギョウ", romaji: "gyogyou", meaning: "漁業", audioUrl: "assets/audio/3548e1502016.mp3" },
+    { word: "ギョルイ", romaji: "gyorui", meaning: "魚類", audioUrl: "assets/audio/760042219a7d.mp3" },
+    { word: "ギョウギ", romaji: "gyougi", meaning: "禮貌", audioUrl: "assets/audio/bf5741354ad3.mp3" },
+    { word: "ギョウレツ", romaji: "gyouretsu", meaning: "隊伍", audioUrl: "assets/audio/5a51299d5d68.mp3" }
   ]},
   { character: "ジャ", romaji: "ja", type: "katakana", category: "youon", audioUrl: "assets/audio/d27a2c8d5a25.mp3", exampleWords: [
     { word: "ジャム", romaji: "jamu", meaning: "果醬", audioUrl: "assets/audio/c8a10bab88c9.mp3" },
-    { word: "ジャケット", romaji: "jaketto", meaning: "外套", audioUrl: "assets/audio/59eda6517d94.mp3" }
+    { word: "ジャケット", romaji: "jaketto", meaning: "外套", audioUrl: "assets/audio/59eda6517d94.mp3" },
+    { word: "ジャングル", romaji: "janguru", meaning: "叢林", audioUrl: "assets/audio/aa1fb9a4d9db.mp3" },
+    { word: "ジャンプ", romaji: "janpu", meaning: "跳躍", audioUrl: "assets/audio/72846f25bfe6.mp3" },
+    { word: "ジャズ", romaji: "jazu", meaning: "爵士樂", audioUrl: "assets/audio/1ea1a3b39f56.mp3" },
+    { word: "ジャガイモ", romaji: "jagaimo", meaning: "馬鈴薯", audioUrl: "assets/audio/32e16c5f6e37.mp3" },
+    { word: "ジャンル", romaji: "janru", meaning: "類型", audioUrl: "assets/audio/e38ec79f98f6.mp3" },
+    { word: "ジャーナリスト", romaji: "jaanarisuto", meaning: "記者", audioUrl: "assets/audio/697277055850.mp3" },
+    { word: "ジャンボ", romaji: "janbo", meaning: "巨大的", audioUrl: "assets/audio/e1b01bc038d3.mp3" },
+    { word: "ジャスミン", romaji: "jasumin", meaning: "茉莉花", audioUrl: "assets/audio/0148ffa6114f.mp3" }
   ]},
   { character: "ジュ", romaji: "ju", type: "katakana", category: "youon", audioUrl: "assets/audio/d689cdfde221.mp3", exampleWords: [
     { word: "ジュース", romaji: "juusu", meaning: "果汁", audioUrl: "assets/audio/08a070c801ee.mp3" },
-    { word: "ジュエリー", romaji: "juerii", meaning: "珠寶", audioUrl: "assets/audio/08221af831f7.mp3" }
+    { word: "ジュエリー", romaji: "juerii", meaning: "珠寶", audioUrl: "assets/audio/08221af831f7.mp3" },
+    { word: "ジュニア", romaji: "junia", meaning: "少年組", audioUrl: "assets/audio/dcbca3d445af.mp3" },
+    { word: "ジュゴン", romaji: "jugon", meaning: "儒艮", audioUrl: "assets/audio/64a5adfe0e28.mp3" },
+    { word: "ジュークボックス", romaji: "juukubokkusu", meaning: "點唱機", audioUrl: "assets/audio/2f4df8b93383.mp3" },
+    { word: "カジュアル", romaji: "kajuaru", meaning: "休閒的", audioUrl: "assets/audio/dd3dd9bbf964.mp3" },
+    { word: "ジュケン", romaji: "juken", meaning: "應考", audioUrl: "assets/audio/f1d1d19f8fbb.mp3" },
+    { word: "ジュウブン", romaji: "juubun", meaning: "足夠", audioUrl: "assets/audio/e76dadbb021a.mp3" }
   ]},
   { character: "ジョ", romaji: "jo", type: "katakana", category: "youon", audioUrl: "assets/audio/76ed0c2287aa.mp3", exampleWords: [
     { word: "ジョギング", romaji: "jogingu", meaning: "慢跑", audioUrl: "assets/audio/5e6b14b91f9c.mp3" },
-    { word: "ジョーク", romaji: "jooku", meaning: "笑話", audioUrl: "assets/audio/9482aee2f25b.mp3" }
+    { word: "ジョーク", romaji: "jooku", meaning: "笑話", audioUrl: "assets/audio/9482aee2f25b.mp3" },
+    { word: "ジョッキ", romaji: "jokki", meaning: "大啤酒杯", audioUrl: "assets/audio/8274de866833.mp3" },
+    { word: "ジョイント", romaji: "jointo", meaning: "接頭", audioUrl: "assets/audio/0a02ffef1a27.mp3" },
+    { word: "ジョーカー", romaji: "jookaa", meaning: "鬼牌", audioUrl: "assets/audio/63702c2713ad.mp3" },
+    { word: "ビジョン", romaji: "bijon", meaning: "願景", audioUrl: "assets/audio/97394443c93d.mp3" },
+    { word: "ジョセイ", romaji: "josei", meaning: "女性", audioUrl: "assets/audio/26ae2e9048f8.mp3" },
+    { word: "ジョシュ", romaji: "joshu", meaning: "助手", audioUrl: "assets/audio/4deda822a94b.mp3" }
   ]},
   { character: "ビャ", romaji: "bya", type: "katakana", category: "youon", audioUrl: "assets/audio/5a4cf9bffb1f.mp3", exampleWords: [
-    { word: "サンビャク", romaji: "sanbyaku", meaning: "三百", audioUrl: "assets/audio/8c05d9570e52.mp3" }
+    { word: "サンビャク", romaji: "sanbyaku", meaning: "三百", audioUrl: "assets/audio/8c05d9570e52.mp3" },
+    { word: "ナンビャク", romaji: "nanbyaku", meaning: "幾百", audioUrl: "assets/audio/961148327cf2.mp3" }
   ]},
   { character: "ビュ", romaji: "byu", type: "katakana", category: "youon", audioUrl: "assets/audio/429869337235.mp3", exampleWords: [
     { word: "インタビュー", romaji: "intabyuu", meaning: "訪問", audioUrl: "assets/audio/073eafeb0c95.mp3" },
-    { word: "レビュー", romaji: "rebyuu", meaning: "評論", audioUrl: "assets/audio/3c5ba2f1b6be.mp3" }
+    { word: "レビュー", romaji: "rebyuu", meaning: "評論", audioUrl: "assets/audio/3c5ba2f1b6be.mp3" },
+    { word: "デビュー", romaji: "debyuu", meaning: "出道", audioUrl: "assets/audio/a708ccd767b1.mp3" },
+    { word: "ビュッフェ", romaji: "byuffe", meaning: "自助餐", audioUrl: "assets/audio/d8c0a0005215.mp3" },
+    { word: "ビューティー", romaji: "byuutii", meaning: "美麗", audioUrl: "assets/audio/e89f5ea023b3.mp3" },
+    { word: "プレビュー", romaji: "purebyuu", meaning: "預覽", audioUrl: "assets/audio/feb4b598e87e.mp3" },
+    { word: "ビュー", romaji: "byuu", meaning: "景觀", audioUrl: "assets/audio/410844c1311c.mp3" }
   ]},
   { character: "ビョ", romaji: "byo", type: "katakana", category: "youon", audioUrl: "assets/audio/994a6ef5bd87.mp3", exampleWords: [
-    { word: "ビョウブ", romaji: "byoubu", meaning: "屏風", audioUrl: "assets/audio/95d2d9a16da4.mp3" }
+    { word: "ビョウブ", romaji: "byoubu", meaning: "屏風", audioUrl: "assets/audio/95d2d9a16da4.mp3" },
+    { word: "ビョーン", romaji: "byoon", meaning: "彈跳聲", audioUrl: "assets/audio/dee0aaa6758e.mp3" },
+    { word: "ビョウイン", romaji: "byouin", meaning: "醫院", audioUrl: "assets/audio/e932e5e037fe.mp3" },
+    { word: "ビョウキ", romaji: "byouki", meaning: "生病", audioUrl: "assets/audio/78f19babf8fe.mp3" },
+    { word: "ビョウドウ", romaji: "byoudou", meaning: "平等", audioUrl: "assets/audio/b4c5537b39e3.mp3" }
   ]},
   { character: "ピャ", romaji: "pya", type: "katakana", category: "youon", audioUrl: "assets/audio/5348b4d2b56b.mp3", exampleWords: [
-    { word: "ハッピャク", romaji: "happyaku", meaning: "八百", audioUrl: "assets/audio/53d3b3896cd9.mp3" }
+    { word: "ハッピャク", romaji: "happyaku", meaning: "八百", audioUrl: "assets/audio/53d3b3896cd9.mp3" },
+    { word: "ロッピャク", romaji: "roppyaku", meaning: "六百", audioUrl: "assets/audio/756860b34eb3.mp3" }
   ]},
   { character: "ピュ", romaji: "pyu", type: "katakana", category: "youon", audioUrl: "assets/audio/b658c8b0f387.mp3", exampleWords: [
     { word: "コンピュータ", romaji: "konpyuuta", meaning: "電腦", audioUrl: "assets/audio/b4d5f27f8efc.mp3" },
-    { word: "ピュア", romaji: "pyua", meaning: "純真的", audioUrl: "assets/audio/fa701e96d26a.mp3" }
+    { word: "ピュア", romaji: "pyua", meaning: "純真的", audioUrl: "assets/audio/fa701e96d26a.mp3" },
+    { word: "ピューマ", romaji: "pyuuma", meaning: "美洲獅", audioUrl: "assets/audio/810033efeb05.mp3" },
+    { word: "ピューリタン", romaji: "pyuuritan", meaning: "清教徒", audioUrl: "assets/audio/1ab88ee076cc.mp3" }
   ]},
   { character: "ピョ", romaji: "pyo", type: "katakana", category: "youon", audioUrl: "assets/audio/6d394d8c8a26.mp3", exampleWords: [
     { word: "ピョンピョン", romaji: "pyonpyon", meaning: "跳跳貌", audioUrl: "assets/audio/c463b1083576.mp3" },
-    { word: "ピョコピョコ", romaji: "pyokopyoko", meaning: "蹦蹦跳跳貌", audioUrl: "assets/audio/2fd43de0e211.mp3" }
+    { word: "ピョコピョコ", romaji: "pyokopyoko", meaning: "蹦蹦跳跳貌", audioUrl: "assets/audio/2fd43de0e211.mp3" },
+    { word: "ピョン", romaji: "pyon", meaning: "跳(狀聲詞)", audioUrl: "assets/audio/13567195956c.mp3" }
   ]}
 ];
